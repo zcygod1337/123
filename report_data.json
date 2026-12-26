@@ -1,0 +1,3946 @@
+{
+  "code": 200,
+  "data": {
+    "userId": 12826887359,
+    "meetTimeOverview": {
+      "exceedPercentage": "87.8",
+      "exceedPercentageWord": "你是绝对的网易云听歌王！",
+      "playNum": 1439,
+      "playDuration": 966172,
+      "regDate": 1734175290000,
+      "newSongRatio": 73
+    },
+    "newDiscoveryDTO": {
+      "totalArtistCount": 1269,
+      "newArtistCount": 836,
+      "newGenreCount": 20,
+      "newGenreName": "国风电子",
+      "totalGenreCount": 73,
+      "higherGenreName": null,
+      "newGenreDetailDtoList": null,
+      "compareSinger": {
+        "singerName": "柿崎ユウタ",
+        "singerId": "54033338",
+        "artistPicUrl": null,
+        "playCnt": 89,
+        "rank": null
+      },
+      "top3SingerDetails": [
+        {
+          "singerName": "Yael Naim",
+          "singerId": "84836",
+          "artistPicUrl": "http://p1.music.126.net/eMcUhEbBRb54Qp05_u4EVQ==/109951165959791903.jpg",
+          "playCnt": null,
+          "rank": 3
+        },
+        {
+          "singerName": "Soulloom苏洛牧",
+          "singerId": "52740062",
+          "artistPicUrl": "http://p1.music.126.net/0MYCPsQBRuNUPQNY215efA==/109951173730372176.jpg",
+          "playCnt": null,
+          "rank": 2
+        },
+        {
+          "singerName": "柿崎ユウタ",
+          "singerId": "54033338",
+          "artistPicUrl": "http://p1.music.126.net/7EdulEOE2fFa7dUzgc40Lw==/109951169746168833.jpg",
+          "playCnt": null,
+          "rank": 1
+        }
+      ],
+      "constellation": {
+        "constellationName": "处女座",
+        "playPct": 42
+      }
+    },
+    "musicMentorDTO": {
+      "playNewSongNum": 63,
+      "shortlyPlaySongNum": 1,
+      "newSong": null,
+      "currentPlay": {
+        "playNewSongNum": 63,
+        "shortlyPlaySongNum": 1,
+        "songName": "Message",
+        "singerName": "くるぶっこちゃん",
+        "singerID": "1084289",
+        "songCoverPicUrl": "http://p1.music.126.net/a7squYl3G2JIK15a1ZoBMg==/109951174190617129.jpg",
+        "firstPlayTime": "2026-10-05",
+        "playCnt": 4,
+        "likeCollectTime": null
+      },
+      "latestCollectLike": null,
+      "minor": null
+    },
+    "holidayDTO": null,
+    "seasonsListen": {
+      "spring": {
+        "songName": "I Can't Wait (feat. GUMI) (我无法等待)",
+        "songId": 3326907142,
+        "singerName": "d0tc0mmie,GUMI",
+        "songPicUrl": "http://p1.music.126.net/L-FHseLF0tNRwwc30EdCvw==/109951173946843783.jpg",
+        "albumId": "353993404",
+        "albumCoverPicUrl": "http://p1.music.126.net/L-FHseLF0tNRwwc30EdCvw==/109951173946843783.jpg",
+        "albumName": "I Can't Wait (feat. GUMI)",
+        "ratio": 19
+      },
+      "summer": {
+        "songName": "春意",
+        "songId": 2674172100,
+        "singerName": "Soulloom苏洛牧",
+        "songPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+        "albumId": "262462482",
+        "albumCoverPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+        "albumName": "春意",
+        "ratio": 39
+      },
+      "autumn": {
+        "songName": "ナイト・オブ・ナイツ",
+        "songId": 562675972,
+        "singerName": "ビートまりお",
+        "songPicUrl": "http://p1.music.126.net/r4gAUgwQ0T074T3Dxi2oUQ==/109951172560584920.jpg",
+        "albumId": "38991145",
+        "albumCoverPicUrl": "http://p1.music.126.net/r4gAUgwQ0T074T3Dxi2oUQ==/109951172560584920.jpg",
+        "albumName": "オールナイト・オブ・ナイツ",
+        "ratio": 36
+      },
+      "winter": {
+        "songName": "CORE",
+        "songId": 39224640,
+        "singerName": "Toby Fox",
+        "songPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+        "albumId": "3428868",
+        "albumCoverPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+        "albumName": "UNDERTALE Soundtrack",
+        "ratio": 6
+      }
+    },
+    "musicWeather": {
+      "weatherName": "星河闪烁",
+      "genreName": "日本流行",
+      "genrePlayCnt": 568,
+      "genreRank": 2,
+      "top5Genres": [
+        {
+          "genreName": "二次元",
+          "rank": 1,
+          "genrePlayCnt": 2088
+        },
+        {
+          "genreName": "日本流行",
+          "rank": 2,
+          "genrePlayCnt": 568
+        },
+        {
+          "genreName": "嘻哈说唱",
+          "rank": 3,
+          "genrePlayCnt": 343
+        },
+        {
+          "genreName": "另类/独立",
+          "rank": 4,
+          "genrePlayCnt": 284
+        },
+        {
+          "genreName": "欧美流行",
+          "rank": 5,
+          "genrePlayCnt": 137
+        }
+      ]
+    },
+    "cityDto": {
+      "cityCount": 1,
+      "totalCountryNum": 1,
+      "citySongDetails": [
+        {
+          "cityName": "潍坊",
+          "locationType": "city",
+          "songName": "春意",
+          "songCoverPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+          "rank": 1
+        }
+      ],
+      "countryList": []
+    },
+    "loopSongDTO": {
+      "playDate": "2026-04-05",
+      "singerName": "Yael Naim",
+      "playCount": 59,
+      "songPicUrl": "http://p1.music.126.net/sHMLmBR_X-MBpw2ASf-iaw==/109951163729510742.jpg",
+      "songName": "New Soul",
+      "songId": 3852042,
+      "bpm": 100
+    },
+    "latePlayDTO": {
+      "thisYear": {
+        "dateDay": "2026-07-20",
+        "hour": 3,
+        "minute": 3,
+        "lateDays": 96,
+        "songName": "最終鬼畜妹フランドール・Ｓ",
+        "songId": 29164541,
+        "artistName": "ビートまりお",
+        "songPicUrl": "http://p1.music.126.net/VgoVXg6aCq6nq_Yu8z6LKA==/109951173517702877.jpg",
+        "year": 2026,
+        "songHSL": null,
+        "risk": false
+      },
+      "companionUserCount": 1
+    },
+    "commonMonthListen": {
+      "monthListenItemList": [
+        {
+          "monthID": 1,
+          "singerName": "GUMI",
+          "playDuration": 6487,
+          "artistPicUrl": "http://p1.music.126.net/uRxuKxc_As2V7JtaCSyUlA==/109951163530015383.jpg"
+        },
+        {
+          "monthID": 2,
+          "singerName": "初音ミク",
+          "playDuration": 117411,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 3,
+          "singerName": "初音ミク",
+          "playDuration": 49210,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 4,
+          "singerName": "Soulloom苏洛牧",
+          "playDuration": 118295,
+          "artistPicUrl": "http://p1.music.126.net/0MYCPsQBRuNUPQNY215efA==/109951173730372176.jpg"
+        },
+        {
+          "monthID": 5,
+          "singerName": "初音ミク",
+          "playDuration": 145317,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 6,
+          "singerName": "初音ミク",
+          "playDuration": 137779,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 7,
+          "singerName": "初音ミク",
+          "playDuration": 244860,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 8,
+          "singerName": "初音ミク",
+          "playDuration": 103962,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 9,
+          "singerName": "Kankitsu",
+          "playDuration": 4360,
+          "artistPicUrl": "http://p1.music.126.net/zt6wKt9_tgZIqePLeqxOgw==/109951167206886678.jpg"
+        },
+        {
+          "monthID": 10,
+          "singerName": "Toby Fox",
+          "playDuration": 12134,
+          "artistPicUrl": "http://p1.music.126.net/1v0s2Vra64EGvHEPfcdj4w==/109951167080689608.jpg"
+        },
+        {
+          "monthID": 11,
+          "singerName": "初音ミク",
+          "playDuration": 12559,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        },
+        {
+          "monthID": 12,
+          "singerName": "初音ミク",
+          "playDuration": 13798,
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+        }
+      ],
+      "playDurationMaxMonth": 7,
+      "blankCount": 0
+    },
+    "continuousDTO": {
+      "continuousListenDays": 19,
+      "playDayNum": 145,
+      "continuousListenPercent": "82.7",
+      "albumPicList": null,
+      "playDayDetail": [
+        {
+          "monthID": 1,
+          "bitmapStr": "1010000000000000110000011000000"
+        },
+        {
+          "monthID": 2,
+          "bitmapStr": "1000001001111011100011011111"
+        },
+        {
+          "monthID": 3,
+          "bitmapStr": "0010000000000010001011001001100"
+        },
+        {
+          "monthID": 4,
+          "bitmapStr": "001111000001000001100000110000"
+        },
+        {
+          "monthID": 5,
+          "bitmapStr": "1111000001000001100111110000010"
+        },
+        {
+          "monthID": 6,
+          "bitmapStr": "001011111111110000100000011100"
+        },
+        {
+          "monthID": 7,
+          "bitmapStr": "0000000011111101111111111111111"
+        },
+        {
+          "monthID": 8,
+          "bitmapStr": "1110001010101101111011111111111"
+        },
+        {
+          "monthID": 9,
+          "bitmapStr": "000100000011000001100100100001"
+        },
+        {
+          "monthID": 10,
+          "bitmapStr": "0111110000001001000000011000000"
+        },
+        {
+          "monthID": 11,
+          "bitmapStr": "000001100101110000001100000100"
+        },
+        {
+          "monthID": 12,
+          "bitmapStr": "0001100000010010011100000000000"
+        }
+      ]
+    },
+    "listenTimePeriod": {
+      "startHour": null,
+      "endHour": null,
+      "songDto": null,
+      "word": null,
+      "playDuration": null,
+      "periodList": [
+        {
+          "periodName": "晚上",
+          "rank": 1,
+          "playDuration": 272591,
+          "songName": "New Soul",
+          "songCoverID": "109951163729510742",
+          "singerID": "84836",
+          "singerName": "Yael Naim"
+        },
+        {
+          "periodName": "深夜",
+          "rank": 2,
+          "playDuration": 244963,
+          "songName": "Final Step!",
+          "songCoverID": "109951166487544475",
+          "singerID": "1098070",
+          "singerName": "Kankitsu"
+        },
+        {
+          "periodName": "下午",
+          "rank": 3,
+          "playDuration": 215445,
+          "songName": "New Soul",
+          "songCoverID": "109951163729510742",
+          "singerID": "84836",
+          "singerName": "Yael Naim"
+        },
+        {
+          "periodName": "中午",
+          "rank": 4,
+          "playDuration": 143419,
+          "songName": "Encounter (feat. 初音ミク)",
+          "songCoverID": "109951169321575830",
+          "singerID": "1072042,159692",
+          "singerName": "Orangestar,初音ミク"
+        },
+        {
+          "periodName": "上午",
+          "rank": 5,
+          "playDuration": 70634,
+          "songName": "春意",
+          "songCoverID": "109951170474178433",
+          "singerID": "52740062",
+          "singerName": "Soulloom苏洛牧"
+        },
+        {
+          "periodName": "早晨",
+          "rank": 6,
+          "playDuration": 239,
+          "songName": "Again",
+          "songCoverID": "109951163415566764",
+          "singerID": "1142011",
+          "singerName": "王极"
+        }
+      ]
+    },
+    "keyWord": {
+      "keyWord": {
+        "keyword": "成为",
+        "hitNum": 200,
+        "lyricList": [
+          {
+            "songName": "unhappy",
+            "songId": null,
+            "singerName": "s0rrow",
+            "lyric": "你究竟想要我成为什么样子",
+            "rank": 1
+          },
+          {
+            "songName": "愛属性",
+            "songId": null,
+            "singerName": "ピノキオピー",
+            "lyric": "爱意愈浓 愈是成为我的弱点",
+            "rank": 2
+          },
+          {
+            "songName": "Terranova",
+            "songId": null,
+            "singerName": "Janina",
+            "lyric": "因为我终将成为强者",
+            "rank": 3
+          },
+          {
+            "songName": "太阳花般的她",
+            "songId": null,
+            "singerName": "Zzh",
+            "lyric": "你的一举一动早成为我身体的习惯",
+            "rank": 4
+          },
+          {
+            "songName": "world.execute (me) ;",
+            "songId": null,
+            "singerName": "Mili",
+            "lyric": "那么我就能够成为",
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "genrePlayRank": {
+      "genreRank": [
+        {
+          "genreName": "二次元",
+          "ratio": 58,
+          "rank": 1,
+          "year": 2026
+        },
+        {
+          "genreName": "日本流行",
+          "ratio": 17,
+          "rank": 2,
+          "year": 2026
+        },
+        {
+          "genreName": "嘻哈说唱",
+          "ratio": 11,
+          "rank": 3,
+          "year": 2026
+        },
+        {
+          "genreName": "另类/独立",
+          "ratio": 9,
+          "rank": 4,
+          "year": 2026
+        },
+        {
+          "genreName": "欧美流行",
+          "ratio": 5,
+          "rank": 5,
+          "year": 2026
+        },
+        {
+          "genreName": "二次元",
+          "ratio": 68,
+          "rank": 1,
+          "year": 2025
+        },
+        {
+          "genreName": "日本流行",
+          "ratio": 15,
+          "rank": 2,
+          "year": 2025
+        },
+        {
+          "genreName": "嘻哈说唱",
+          "ratio": 12,
+          "rank": 3,
+          "year": 2025
+        },
+        {
+          "genreName": "舞曲",
+          "ratio": 3,
+          "rank": 4,
+          "year": 2025
+        },
+        {
+          "genreName": "Hardcore",
+          "ratio": 2,
+          "rank": 5,
+          "year": 2025
+        },
+        {
+          "genreName": "二次元",
+          "ratio": 65,
+          "rank": 1,
+          "year": 2024
+        },
+        {
+          "genreName": "日本流行",
+          "ratio": 12,
+          "rank": 2,
+          "year": 2024
+        },
+        {
+          "genreName": "Phonk",
+          "ratio": 12,
+          "rank": 3,
+          "year": 2024
+        },
+        {
+          "genreName": "嘻哈说唱",
+          "ratio": 9,
+          "rank": 4,
+          "year": 2024
+        },
+        {
+          "genreName": "欧美流行",
+          "ratio": 2,
+          "rank": 5,
+          "year": 2024
+        }
+      ],
+      "word": null,
+      "genreGrow": {
+        "genreYearCount": 3,
+        "priorityValue": 1,
+        "genreList": [
+          "二次元",
+          "日本流行",
+          "嘻哈说唱"
+        ]
+      }
+    },
+    "musicColor": {
+      "thisYear": {
+        "year": 2026,
+        "color": {
+          "albumDtoList": [
+            {
+              "albumPicUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+              "colorName": "蓝",
+              "rgb": "56,64,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+              "colorName": "蓝",
+              "rgb": "32,56,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XGHsj0FoF1wLFQTSlwSj_w==/109951166373105865.jpg",
+              "colorName": "蓝",
+              "rgb": "192,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L-FHseLF0tNRwwc30EdCvw==/109951173946843783.jpg",
+              "colorName": "蓝",
+              "rgb": "144,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/0OpvJN8ZKEbYG4sY2sY4iA==/109951173268067153.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XQojURqfFBrkFZbFyMu60Q==/109951168696370601.jpg",
+              "colorName": "蓝",
+              "rgb": "72,72,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DiiNr__7Y5exxq3l4E9nOw==/109951173355280084.jpg",
+              "colorName": "蓝",
+              "rgb": "80,168,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/cK3Rm-WaJwNw9pOWg7DX-A==/109951167750223899.jpg",
+              "colorName": "蓝",
+              "rgb": "24,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Zxwru1vGpIGQxyXjju6fXQ==/109951172512079279.jpg",
+              "colorName": "蓝",
+              "rgb": "104,176,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/lYPGYNuN2i73JnEKd0EF6Q==/109951170362289570.jpg",
+              "colorName": "蓝",
+              "rgb": "40,40,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XXfALgJxSbLJoDKANaRL3g==/109951172581576240.jpg",
+              "colorName": "蓝",
+              "rgb": "0,0,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/miO6JDHajIIuxwkTaUKKjw==/109951167299561195.jpg",
+              "colorName": "蓝",
+              "rgb": "64,64,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-OxCLbGs-JxKtPaBCo1yuw==/18801648835570109.jpg",
+              "colorName": "蓝",
+              "rgb": "16,32,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Yfl0riTC3KPP3GmP02rXmw==/109951168539224764.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ZYcAKGKo6ep-JeDunva9VQ==/109951169529942482.jpg",
+              "colorName": "蓝",
+              "rgb": "0,88,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/GKWbbHnGlQ9rsySd6nUZYA==/109951170483167497.jpg",
+              "colorName": "蓝",
+              "rgb": "136,144,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/9h-NNVWOhdLCUPvGbeefgw==/109951166824869051.jpg",
+              "colorName": "蓝",
+              "rgb": "8,24,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/3pPRmCKFIkn4VfL0nQjpSg==/109951169846231466.jpg",
+              "colorName": "蓝",
+              "rgb": "88,96,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/r4gAUgwQ0T074T3Dxi2oUQ==/109951172560584920.jpg",
+              "colorName": "蓝",
+              "rgb": "40,48,128"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/9ByZ8geRwMQUF_TIGUwIQA==/109951171381629585.jpg",
+              "colorName": "蓝",
+              "rgb": "32,80,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L-bkRWTtxmcHuZUwYqzY4A==/109951172553253444.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/CyuqjCMQjMaoFLz5jJPwRQ==/109951169788091388.jpg",
+              "colorName": "蓝",
+              "rgb": "144,168,176"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+              "colorName": "红",
+              "rgb": "208,152,160"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+              "colorName": "红",
+              "rgb": "168,144,152"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/88iYP1VLdsRVDQ11x0oKIg==/109951167229202030.jpg",
+              "colorName": "红",
+              "rgb": "232,184,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+              "colorName": "红",
+              "rgb": "248,216,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/bSY7yOoQMBmpTaOxec37hQ==/109951167068823525.jpg",
+              "colorName": "红",
+              "rgb": "224,208,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Zr4qiaogZWdwCnjwOQX1jA==/109951172398741825.jpg",
+              "colorName": "红",
+              "rgb": "224,16,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-BSiiFCG3af8tGe8IayXvg==/109951172240436598.jpg",
+              "colorName": "红",
+              "rgb": "120,16,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/7bDVQeiiHUdUNCDSausY9g==/109951172845223443.jpg",
+              "colorName": "红",
+              "rgb": "208,80,160"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/0FlavtrN2DNdHNmXL9-QCw==/109951173518389238.jpg",
+              "colorName": "红",
+              "rgb": "176,56,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/_nYuYqcTQZ5FwOZ3YDOL_w==/109951167614001194.jpg",
+              "colorName": "红",
+              "rgb": "248,224,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/KDSwlVeBQXONt06BmbtnjA==/109951172639966388.jpg",
+              "colorName": "红",
+              "rgb": "80,8,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Kg6Fus3jMgm3fcYigpyq6A==/109951172694950336.jpg",
+              "colorName": "红",
+              "rgb": "144,8,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/JeIQ_aaJ9QILCbSVP-KfcQ==/109951164388336842.jpg",
+              "colorName": "红",
+              "rgb": "248,208,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/f7VNp1ea18mgTLnhtAZDSg==/109951173516992872.jpg",
+              "colorName": "红",
+              "rgb": "224,184,176"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/gGikElVffIx9kbyGZjSqag==/109951169708147805.jpg",
+              "colorName": "红",
+              "rgb": "224,136,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/sghg42UX_bqRXUcuXXUirw==/109951173322143917.jpg",
+              "colorName": "红",
+              "rgb": "72,16,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/_azWqEJONmEBBPX_B_dJeg==/109951167754086725.jpg",
+              "colorName": "红",
+              "rgb": "184,80,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+              "colorName": "黑",
+              "rgb": "0,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/M8N-oEHuASbL9UOVy4uWJA==/109951169070082946.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/SNo7eV6_h13n1g7Zb6IHCA==/109951168728765126.jpg",
+              "colorName": "黑",
+              "rgb": "8,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/kJwaLkqS3w2IG867ZDVEWw==/109951173451153702.jpg",
+              "colorName": "黑",
+              "rgb": "0,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rz7BYxyapi0x4eY4UwTjNw==/109951173003194885.jpg",
+              "colorName": "黑",
+              "rgb": "88,88,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ucnj2qUKsOs7sxQSgGLYoQ==/109951173264162462.jpg",
+              "colorName": "黑",
+              "rgb": "32,32,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Mgk9wFtc2GJpIkFgv4trhA==/109951166183637757.jpg",
+              "colorName": "黑",
+              "rgb": "0,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/jfC9Vhlah7CrImvFES_1gA==/109951167689185250.jpg",
+              "colorName": "黑",
+              "rgb": "8,16,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/CgmvECUNfU2jomfVHSCQwQ==/1395280259217332.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Tz8XFSbIp_hMMY3PHEXthg==/109951165086888845.jpg",
+              "colorName": "黑",
+              "rgb": "64,64,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/lt6-XWuC-bnDJYN8b_YP6A==/109951171892178000.jpg",
+              "colorName": "黑",
+              "rgb": "24,24,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Gaeo-7jbwGTzmKB-GhZhag==/109951172354817632.jpg",
+              "colorName": "黑",
+              "rgb": "56,56,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/jxZNYQgqRrHnqqZR_Dp5_Q==/109951163639667798.jpg",
+              "colorName": "黑",
+              "rgb": "16,16,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/62ry6gax3Loq1gSD52eKNA==/109951165315380201.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XivGq_CRsbJf5u-Psd2Sog==/109951172724766757.jpg",
+              "colorName": "黑",
+              "rgb": "64,64,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/EYW7ixzw1R0qQO-LJX_2Fw==/109951171530414726.jpg",
+              "colorName": "黑",
+              "rgb": "40,40,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/5c5td5fAH2mLxmhheVnwSQ==/109951164127309465.jpg",
+              "colorName": "白",
+              "rgb": "240,232,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/IPPkUBxH-8gpcEdSYNOUdw==/109951171892347931.jpg",
+              "colorName": "白",
+              "rgb": "168,168,168"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/QGmL6BWOSyEj2mbRXG4aIQ==/3399689959895351.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8eLwSlMcOaQcStbWRyTkDw==/109951171917742442.jpg",
+              "colorName": "白",
+              "rgb": "184,184,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Lm1hwEpDQ531DeRcsBpn0g==/109951171933919945.jpg",
+              "colorName": "白",
+              "rgb": "208,208,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/KplmL6-jPYXSDcZLJm3LZw==/5834008697196664.jpg",
+              "colorName": "白",
+              "rgb": "232,224,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/nutZxx_HH402OotZGzfXaw==/109951169040026148.jpg",
+              "colorName": "白",
+              "rgb": "248,248,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+              "colorName": "白",
+              "rgb": "208,208,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/7sJ9SMV8-r0tMCVyMX48Bw==/109951164217776063.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Elb8B1lagN5quGDHRVQ7yg==/109951168771802625.jpg",
+              "colorName": "白",
+              "rgb": "216,216,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/JynZ7QqX4ZWL3wdogX3woA==/109951166706673050.jpg",
+              "colorName": "白",
+              "rgb": "136,136,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8wJbXoQytg4P1wi2mH0mpg==/109951171495608936.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qptT3GtMNMijkADBBtzI_Q==/109951170099392777.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/NSm_ugJgSE2PrBYZLUIQmA==/109951166543713781.jpg",
+              "colorName": "白",
+              "rgb": "192,192,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/sHMLmBR_X-MBpw2ASf-iaw==/109951163729510742.jpg",
+              "colorName": "黄",
+              "rgb": "80,72,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Y_vK7W1b461hzVByxo2qcA==/109951166291504783.jpg",
+              "colorName": "黄",
+              "rgb": "48,48,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/3lrQ2EUssLYvY5B2nQYHOw==/109951164700859892.jpg",
+              "colorName": "黄",
+              "rgb": "176,168,152"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/6_oOAFwqRnW1m_S7EZk5OQ==/109951169274100743.jpg",
+              "colorName": "黄",
+              "rgb": "64,48,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-GuKq54-DImGO47nA8G6rw==/109951174397400417.jpg",
+              "colorName": "黄",
+              "rgb": "88,64,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/I3XunOL3IGvZeEuT6ZtXkQ==/7923080790859517.jpg",
+              "colorName": "黄",
+              "rgb": "216,208,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/i5Ddoih-vlw0tXuvMEM93Q==/109951163209864360.jpg",
+              "colorName": "黄",
+              "rgb": "64,40,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/AyOZCkH55VboMessdJnXGg==/109951170067309376.jpg",
+              "colorName": "黄",
+              "rgb": "248,248,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Ui1vaEBxqam5hfogF_dqvw==/109951171928923336.jpg",
+              "colorName": "黄",
+              "rgb": "248,208,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/3Ge69vEmR0o8xsE_q12aMQ==/109951164528180190.jpg",
+              "colorName": "黄",
+              "rgb": "120,64,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Xmc0Tjv42n4EEeRbiVyyIw==/1786706395146092.jpg",
+              "colorName": "黄",
+              "rgb": "192,184,168"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/NZxtfxWh_dUbSLO5CSHpWw==/109951169858025479.jpg",
+              "colorName": "黄",
+              "rgb": "232,136,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/b6cwIaAUy5MXSm3iNC0KNg==/109951163352158677.jpg",
+              "colorName": "黄",
+              "rgb": "248,232,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/0dTQXL82uDXptr0T-hcTLw==/109951174299319738.jpg",
+              "colorName": "黄",
+              "rgb": "40,40,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/6Vd1hbi_EVJNVvcaqmVq2w==/109951173608427390.jpg",
+              "colorName": "绿",
+              "rgb": "88,104,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/fpcRaptwyJArBk2yVHOcug==/109951166355467180.jpg",
+              "colorName": "绿",
+              "rgb": "216,224,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-gqv2SAG4MMD2ZE-hj53yg==/109951163415566764.jpg",
+              "colorName": "绿",
+              "rgb": "64,88,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-RG3l2AeHDzcbOc-7rVa1Q==/109951170603514752.jpg",
+              "colorName": "绿",
+              "rgb": "72,80,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/JqqZ8FHNg4nBT2vd2O1hww==/109951170756501668.jpg",
+              "colorName": "绿",
+              "rgb": "56,64,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/jn43eEp6_DbdC6bjmregvg==/109951170450400298.jpg",
+              "colorName": "绿",
+              "rgb": "64,80,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/nZaMnTAuXNzOCJZIkYe0ug==/109951167935472183.jpg",
+              "colorName": "绿",
+              "rgb": "88,136,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+              "colorName": "紫",
+              "rgb": "104,72,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qcjajZghGF2_RSwlYIRH6Q==/109951166373113563.jpg",
+              "colorName": "紫",
+              "rgb": "64,16,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/GPlsonsHSwtG8GSDTMfeuA==/109951169410333542.jpg",
+              "colorName": "紫",
+              "rgb": "80,40,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ePJqJd5wJRpKjECKXyKVoA==/109951168528925758.jpg",
+              "colorName": "紫",
+              "rgb": "48,40,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/7UfELv4wr5dIiTn7BCeSYQ==/109951166487544475.jpg",
+              "colorName": "紫",
+              "rgb": "184,16,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/YlUfSH-bvwxT3f7GtupZdg==/109951167164247616.jpg",
+              "colorName": "青",
+              "rgb": "8,48,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DHWk4cXSFy3k1tuw9KGgOw==/109951173847117962.jpg",
+              "colorName": "青",
+              "rgb": "24,48,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/wKUlreva8l0Jm80Hqukqeg==/109951169071863644.jpg",
+              "colorName": "青",
+              "rgb": "0,168,152"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/40Kmabh9lplEoaSbMO5XuQ==/109951172908392121.jpg",
+              "colorName": "粉",
+              "rgb": "232,168,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/UtBzZyeeHb84vRQXWoH48A==/19019352137357551.jpg",
+              "colorName": "粉",
+              "rgb": "216,176,208"
+            }
+          ],
+          "albumTop35List": [
+            {
+              "albumPicUrl": "http://p1.music.126.net/Zxwru1vGpIGQxyXjju6fXQ==/109951172512079279.jpg",
+              "colorName": "蓝",
+              "rgb": "104,176,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+              "colorName": "蓝",
+              "rgb": "32,56,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/9ByZ8geRwMQUF_TIGUwIQA==/109951171381629585.jpg",
+              "colorName": "蓝",
+              "rgb": "32,80,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/cK3Rm-WaJwNw9pOWg7DX-A==/109951167750223899.jpg",
+              "colorName": "蓝",
+              "rgb": "24,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/GKWbbHnGlQ9rsySd6nUZYA==/109951170483167497.jpg",
+              "colorName": "蓝",
+              "rgb": "136,144,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L-FHseLF0tNRwwc30EdCvw==/109951173946843783.jpg",
+              "colorName": "蓝",
+              "rgb": "144,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XQojURqfFBrkFZbFyMu60Q==/109951168696370601.jpg",
+              "colorName": "蓝",
+              "rgb": "72,72,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/lYPGYNuN2i73JnEKd0EF6Q==/109951170362289570.jpg",
+              "colorName": "蓝",
+              "rgb": "40,40,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/9h-NNVWOhdLCUPvGbeefgw==/109951166824869051.jpg",
+              "colorName": "蓝",
+              "rgb": "8,24,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ZYcAKGKo6ep-JeDunva9VQ==/109951169529942482.jpg",
+              "colorName": "蓝",
+              "rgb": "0,88,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/CyuqjCMQjMaoFLz5jJPwRQ==/109951169788091388.jpg",
+              "colorName": "蓝",
+              "rgb": "144,168,176"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+              "colorName": "蓝",
+              "rgb": "56,64,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/r4gAUgwQ0T074T3Dxi2oUQ==/109951172560584920.jpg",
+              "colorName": "蓝",
+              "rgb": "40,48,128"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Yfl0riTC3KPP3GmP02rXmw==/109951168539224764.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/3pPRmCKFIkn4VfL0nQjpSg==/109951169846231466.jpg",
+              "colorName": "蓝",
+              "rgb": "88,96,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XGHsj0FoF1wLFQTSlwSj_w==/109951166373105865.jpg",
+              "colorName": "蓝",
+              "rgb": "192,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/miO6JDHajIIuxwkTaUKKjw==/109951167299561195.jpg",
+              "colorName": "蓝",
+              "rgb": "64,64,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L-bkRWTtxmcHuZUwYqzY4A==/109951172553253444.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-OxCLbGs-JxKtPaBCo1yuw==/18801648835570109.jpg",
+              "colorName": "蓝",
+              "rgb": "16,32,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DiiNr__7Y5exxq3l4E9nOw==/109951173355280084.jpg",
+              "colorName": "蓝",
+              "rgb": "80,168,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/0OpvJN8ZKEbYG4sY2sY4iA==/109951173268067153.jpg",
+              "colorName": "蓝",
+              "rgb": "32,40,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XXfALgJxSbLJoDKANaRL3g==/109951172581576240.jpg",
+              "colorName": "蓝",
+              "rgb": "0,0,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/CgmvECUNfU2jomfVHSCQwQ==/1395280259217332.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Gaeo-7jbwGTzmKB-GhZhag==/109951172354817632.jpg",
+              "colorName": "黑",
+              "rgb": "56,56,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rz7BYxyapi0x4eY4UwTjNw==/109951173003194885.jpg",
+              "colorName": "黑",
+              "rgb": "88,88,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XivGq_CRsbJf5u-Psd2Sog==/109951172724766757.jpg",
+              "colorName": "黑",
+              "rgb": "64,64,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Mgk9wFtc2GJpIkFgv4trhA==/109951166183637757.jpg",
+              "colorName": "黑",
+              "rgb": "0,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DHWk4cXSFy3k1tuw9KGgOw==/109951173847117962.jpg",
+              "colorName": "青",
+              "rgb": "24,48,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qcjajZghGF2_RSwlYIRH6Q==/109951166373113563.jpg",
+              "colorName": "紫",
+              "rgb": "64,16,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/GPlsonsHSwtG8GSDTMfeuA==/109951169410333542.jpg",
+              "colorName": "紫",
+              "rgb": "80,40,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/EYW7ixzw1R0qQO-LJX_2Fw==/109951171530414726.jpg",
+              "colorName": "黑",
+              "rgb": "40,40,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-gqv2SAG4MMD2ZE-hj53yg==/109951163415566764.jpg",
+              "colorName": "绿",
+              "rgb": "64,88,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/wKUlreva8l0Jm80Hqukqeg==/109951169071863644.jpg",
+              "colorName": "青",
+              "rgb": "0,168,152"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/7UfELv4wr5dIiTn7BCeSYQ==/109951166487544475.jpg",
+              "colorName": "紫",
+              "rgb": "184,16,184"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/62ry6gax3Loq1gSD52eKNA==/109951165315380201.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,24"
+            }
+          ],
+          "top1Color": "蓝"
+        }
+      },
+      "lastYear": {
+        "year": 2025,
+        "color": {
+          "albumDtoList": [
+            {
+              "albumPicUrl": "http://p1.music.126.net/zY3LhRNh4kWQnnx1DPmYwA==/109951169504181601.jpg",
+              "colorName": "蓝",
+              "rgb": "216,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/krUzudT5MAVgG9T7zuNkEg==/109951170958970815.jpg",
+              "colorName": "蓝",
+              "rgb": "40,40,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/JqMi5hER6yVK4t5vPWLztw==/109951163288734913.jpg",
+              "colorName": "蓝",
+              "rgb": "40,96,144"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Qw_gyr-82M11J7H9S77VPg==/109951170406088878.jpg",
+              "colorName": "蓝",
+              "rgb": "48,72,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/b2vzmM3_-Ni5Ne-KAaH96A==/109951169285887945.jpg",
+              "colorName": "蓝",
+              "rgb": "40,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/NdMOsM9qJKJLVTFHkRrccA==/109951170461213135.jpg",
+              "colorName": "蓝",
+              "rgb": "168,192,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/wTO7xsKa9YbeZGtgMzDZGw==/109951163807651102.jpg",
+              "colorName": "蓝",
+              "rgb": "32,72,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/cK3Rm-WaJwNw9pOWg7DX-A==/109951167750223899.jpg",
+              "colorName": "蓝",
+              "rgb": "24,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/sxOxiEJSVTF5vvQaMdwh5Q==/109951170525884404.jpg",
+              "colorName": "蓝",
+              "rgb": "96,128,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/XGHsj0FoF1wLFQTSlwSj_w==/109951166373105865.jpg",
+              "colorName": "蓝",
+              "rgb": "192,224,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/a6Rleul9kopVjL5vvpE-dQ==/109951169735348283.jpg",
+              "colorName": "蓝",
+              "rgb": "72,128,160"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/l6xdXijNW5UJo63qxfhHLw==/109951166972920696.jpg",
+              "colorName": "蓝",
+              "rgb": "40,112,144"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/5kIcYrMgdjhPb4Lsf71hvA==/109951166099784628.jpg",
+              "colorName": "蓝",
+              "rgb": "104,192,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qbSHmnsOhgXhXWsO66PLVA==/109951171222944420.jpg",
+              "colorName": "蓝",
+              "rgb": "32,32,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Jjqs_xLCpugzV3NhxelDFg==/109951165315388508.jpg",
+              "colorName": "蓝",
+              "rgb": "136,168,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/IAvq4THlRj0Yaxq2z8b90w==/109951167756195160.jpg",
+              "colorName": "蓝",
+              "rgb": "8,8,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/o4oGz2VkXrjjT0AS6u4HEA==/109951169549986111.jpg",
+              "colorName": "蓝",
+              "rgb": "0,0,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/5Jb-rFzn657TIm1jzojk5A==/109951165098711210.jpg",
+              "colorName": "蓝",
+              "rgb": "72,80,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/iFKXM4SZJ-hgnIshLLEmzg==/109951169315417664.jpg",
+              "colorName": "蓝",
+              "rgb": "80,136,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Salpf94-DZDCPL5XydmUcA==/109951168459590245.jpg",
+              "colorName": "蓝",
+              "rgb": "40,176,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/QasF6-CIR7r4jwmlDwE2nQ==/109951169591710670.jpg",
+              "colorName": "蓝",
+              "rgb": "32,72,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/1iZC0lS-2SbXto3IzJX_tw==/7943971512750366.jpg",
+              "colorName": "蓝",
+              "rgb": "24,24,48"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rGRfS1wSBcQcrN2F7bY4tw==/109951168067420441.jpg",
+              "colorName": "蓝",
+              "rgb": "72,168,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/F6iOfm25HL8OLZWgrVVB1Q==/109951165779582807.jpg",
+              "colorName": "红",
+              "rgb": "232,104,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/erwNzmHeFoRKv1jJPixhlg==/109951170144446672.jpg",
+              "colorName": "红",
+              "rgb": "216,88,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Qy-l8cHOF83I6sC5eoi3mg==/803742999904450.jpg",
+              "colorName": "红",
+              "rgb": "112,64,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qP85jcrONLD1jtRSFoffFw==/109951170261457989.jpg",
+              "colorName": "红",
+              "rgb": "248,192,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+              "colorName": "红",
+              "rgb": "248,216,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/AfFx_DLuAnV8ctvw_ILqLw==/109951170138595918.jpg",
+              "colorName": "红",
+              "rgb": "88,24,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/TjcmJDvWp1fb86qUObB6Pw==/109951171361779017.jpg",
+              "colorName": "红",
+              "rgb": "248,120,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/xb0zKtczZ_JV28P2TEY7Kw==/109951170450377806.jpg",
+              "colorName": "红",
+              "rgb": "40,32,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/-BSiiFCG3af8tGe8IayXvg==/109951172240436598.jpg",
+              "colorName": "红",
+              "rgb": "120,16,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rO-NRerWNFHke7whEJRJbg==/109951166940350080.jpg",
+              "colorName": "红",
+              "rgb": "248,224,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/J5nowFc7Epy1kQB2T9jIZA==/109951170962782578.jpg",
+              "colorName": "红",
+              "rgb": "160,72,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ScwYuq88dnahampgDQ9Hxw==/109951166158713797.jpg",
+              "colorName": "红",
+              "rgb": "232,48,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rpHp9LXPISjd9_T0XLNPKA==/109951166029877989.jpg",
+              "colorName": "红",
+              "rgb": "48,24,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L9GTI_NzLU7poVEfLqKXQg==/109951171914759422.jpg",
+              "colorName": "红",
+              "rgb": "208,168,168"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DmrEz0M4GwSeISIReCNNgw==/109951171319581237.jpg",
+              "colorName": "红",
+              "rgb": "88,16,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/_0EPPAiKLQqddTZ5eKSqBw==/109951163136011717.jpg",
+              "colorName": "红",
+              "rgb": "240,208,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Rois3Sl0SabUuDQ5Az2X9w==/109951164079708306.jpg",
+              "colorName": "红",
+              "rgb": "72,40,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/6N8P0OvhA1CVihjEsMwX2g==/109951170323583596.jpg",
+              "colorName": "红",
+              "rgb": "152,48,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/4QAIBcRP-LrMu9FMC-JxSg==/109951170466407370.jpg",
+              "colorName": "红",
+              "rgb": "136,72,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/VFIstIC8WR6Y_KhYUrj14w==/109951170726113482.jpg",
+              "colorName": "红",
+              "rgb": "184,80,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/RGKjXKFyWHHrumM2QzGqmw==/109951168479454537.jpg",
+              "colorName": "红",
+              "rgb": "240,80,176"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/lvnDZPuvFZOUcbXy-mfqig==/109951169459991843.jpg",
+              "colorName": "红",
+              "rgb": "176,80,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/AyOZCkH55VboMessdJnXGg==/109951170067309376.jpg",
+              "colorName": "黄",
+              "rgb": "248,248,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/gozts_soojmdyEIn2SFdWg==/109951170171871204.jpg",
+              "colorName": "黄",
+              "rgb": "248,216,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/RmyXrZ3npZhfhI98lMtQtQ==/109951168142043290.jpg",
+              "colorName": "黄",
+              "rgb": "64,56,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/b6cwIaAUy5MXSm3iNC0KNg==/109951163352158677.jpg",
+              "colorName": "黄",
+              "rgb": "248,232,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8d6xvUjjtTKmoiQhbyYDrw==/109951170410073756.jpg",
+              "colorName": "黄",
+              "rgb": "224,152,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/hCZpnIBhdRAyRH_z8yG6PA==/109951170400194012.jpg",
+              "colorName": "黄",
+              "rgb": "232,216,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/4PPSVwXr4ZQ059gYtoLZww==/109951165533745772.jpg",
+              "colorName": "黄",
+              "rgb": "248,248,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/PX50NwJpb2h5wQTd2A8Dmg==/109951163393412039.jpg",
+              "colorName": "黄",
+              "rgb": "248,240,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/JDC7rc41RKwHkK4Qj-8N_Q==/109951171402487529.jpg",
+              "colorName": "黄",
+              "rgb": "216,200,160"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/dfaKlZSjl8pa33HT1uf2Yg==/109951169212922408.jpg",
+              "colorName": "黄",
+              "rgb": "240,168,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/E7reb696hs5YuGjgOBPWLg==/109951167656402279.jpg",
+              "colorName": "黄",
+              "rgb": "240,224,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8i-fh32MJD0mbOAAoiaCNw==/109951170729335255.jpg",
+              "colorName": "黄",
+              "rgb": "248,224,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L0MWrupX2b9oKG1Jbtt-8A==/109951167985679072.jpg",
+              "colorName": "黄",
+              "rgb": "232,120,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/LMJ_Ml3wkdYYhC9Iek-kvw==/109951164945881971.jpg",
+              "colorName": "黄",
+              "rgb": "240,216,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/OcHsZ3fgCSaqy-KDqrCV3A==/109951169527811153.jpg",
+              "colorName": "黄",
+              "rgb": "248,232,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/PL7GQCtM45NAf5_hxm72Rg==/109951168874899110.jpg",
+              "colorName": "黄",
+              "rgb": "240,216,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/bpSIdIfHUVL5lzItkXquvA==/109951170479356879.jpg",
+              "colorName": "黄",
+              "rgb": "248,200,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+              "colorName": "白",
+              "rgb": "208,208,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/L0lDDKJ8Y-jzxDUe3iVGoA==/109951165947846681.jpg",
+              "colorName": "白",
+              "rgb": "216,216,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/KgujkE0KStoByh8-9apW2g==/109951169367438149.jpg",
+              "colorName": "白",
+              "rgb": "248,248,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ssdvPWYfmjFPFceeDd4X7w==/109951168567590905.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ibaYCZtqVRnecs2ArfgHSg==/109951170086762854.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/STQhkwoZysO5wosCjc2Xbg==/109951165777027388.jpg",
+              "colorName": "白",
+              "rgb": "248,240,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8vNw9Ia-_mA5eT46S_pH_Q==/109951169389864780.jpg",
+              "colorName": "白",
+              "rgb": "240,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/j1Ni4kDrVk8jf5e44_zhDQ==/2539871862571061.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/T1K0vZ288s71_MKr3KJK5g==/109951169869151339.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/d122XjfgjMXws66257_fsQ==/109951168308702213.jpg",
+              "colorName": "白",
+              "rgb": "240,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/_I4EqX5FGStG3HYr8Z9o2g==/109951167338948230.jpg",
+              "colorName": "白",
+              "rgb": "248,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/djQ6z-r849_eFQ3IyzUzUw==/109951169463241639.jpg",
+              "colorName": "白",
+              "rgb": "240,232,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/cP7pg71I0TK_JH7O4P_4yQ==/109951167643754734.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/4Uq6692bXVMicrT2k9mo_A==/109951171831893663.jpg",
+              "colorName": "白",
+              "rgb": "248,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/8gPFWvVjlxlyG8YS1qUJNw==/109951166319416290.jpg",
+              "colorName": "黑",
+              "rgb": "8,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
+              "colorName": "黑",
+              "rgb": "24,24,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/62ry6gax3Loq1gSD52eKNA==/109951165315380201.jpg",
+              "colorName": "黑",
+              "rgb": "16,8,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+              "colorName": "黑",
+              "rgb": "0,0,0"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/LCnmDm-iM7PgAbN2jNGgAA==/109951169553964474.jpg",
+              "colorName": "黑",
+              "rgb": "112,112,112"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/jz0AxOuZbCleTTjZmkzmEw==/109951169187768213.jpg",
+              "colorName": "黑",
+              "rgb": "80,80,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/EYW7ixzw1R0qQO-LJX_2Fw==/109951171530414726.jpg",
+              "colorName": "黑",
+              "rgb": "40,40,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/jfC9Vhlah7CrImvFES_1gA==/109951167689185250.jpg",
+              "colorName": "黑",
+              "rgb": "8,16,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/pR-PQou9Ik0ssp_g78bQ8A==/109951165779116642.jpg",
+              "colorName": "青",
+              "rgb": "32,40,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/WXAAn_D-gfPB9iVcVZQwAw==/109951163037603327.jpg",
+              "colorName": "青",
+              "rgb": "208,232,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/VXRkdwjwF24JsG-Z74je1w==/109951163984331036.jpg",
+              "colorName": "青",
+              "rgb": "56,104,104"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/EDJ2Sw9RQI8XUmd23SpgLA==/109951169614152187.jpg",
+              "colorName": "青",
+              "rgb": "136,208,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Wgi0eBdLS0m5910SuAeqkg==/109951163014923061.jpg",
+              "colorName": "青",
+              "rgb": "152,200,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/0uIypvfFOdxceKBD7kaedA==/109951166919149354.jpg",
+              "colorName": "青",
+              "rgb": "32,64,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/wp27EdoMjn_Fb5uKCk1GfQ==/109951167632194635.jpg",
+              "colorName": "青",
+              "rgb": "184,224,232"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/J4tPHh-Ayb0PAHsN-P1fiQ==/109951170469828129.jpg",
+              "colorName": "紫",
+              "rgb": "24,0,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/y-irYBEWAQvhgPNoAOH7og==/109951169538579541.jpg",
+              "colorName": "紫",
+              "rgb": "64,48,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/1CBiUCxiCTjEQsihY8eEZQ==/109951164945893554.jpg",
+              "colorName": "紫",
+              "rgb": "88,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Mf3uMOXBLG1fmrvVA_iCpg==/109951164417887928.jpg",
+              "colorName": "紫",
+              "rgb": "64,56,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/CN5bP6hxB2TXmyMgAPKqHA==/109951165925710451.jpg",
+              "colorName": "紫",
+              "rgb": "48,24,144"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/tMW8rCSFMCOB0Mevzv5fEQ==/109951167986519685.jpg",
+              "colorName": "绿",
+              "rgb": "192,216,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/fpcRaptwyJArBk2yVHOcug==/109951166355467180.jpg",
+              "colorName": "绿",
+              "rgb": "216,224,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/yC5vtdo1c3Y-MHk2DmySXg==/109951170037297531.jpg",
+              "colorName": "绿",
+              "rgb": "224,240,216"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/uR3CvZjUHPPTnVt9rqzlOQ==/109951171482333342.jpg",
+              "colorName": "绿",
+              "rgb": "192,248,8"
+            }
+          ],
+          "albumTop35List": [
+            {
+              "albumPicUrl": "http://p1.music.126.net/L0MWrupX2b9oKG1Jbtt-8A==/109951167985679072.jpg",
+              "colorName": "黄",
+              "rgb": "232,120,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/KgujkE0KStoByh8-9apW2g==/109951169367438149.jpg",
+              "colorName": "白",
+              "rgb": "248,248,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Mf3uMOXBLG1fmrvVA_iCpg==/109951164417887928.jpg",
+              "colorName": "紫",
+              "rgb": "64,56,120"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/4QAIBcRP-LrMu9FMC-JxSg==/109951170466407370.jpg",
+              "colorName": "红",
+              "rgb": "136,72,72"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/b6cwIaAUy5MXSm3iNC0KNg==/109951163352158677.jpg",
+              "colorName": "黄",
+              "rgb": "248,232,8"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/PL7GQCtM45NAf5_hxm72Rg==/109951168874899110.jpg",
+              "colorName": "黄",
+              "rgb": "240,216,208"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/STQhkwoZysO5wosCjc2Xbg==/109951165777027388.jpg",
+              "colorName": "白",
+              "rgb": "248,240,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/4Uq6692bXVMicrT2k9mo_A==/109951171831893663.jpg",
+              "colorName": "白",
+              "rgb": "248,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/hCZpnIBhdRAyRH_z8yG6PA==/109951170400194012.jpg",
+              "colorName": "黄",
+              "rgb": "232,216,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/Rois3Sl0SabUuDQ5Az2X9w==/109951164079708306.jpg",
+              "colorName": "红",
+              "rgb": "72,40,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ibaYCZtqVRnecs2ArfgHSg==/109951170086762854.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rO-NRerWNFHke7whEJRJbg==/109951166940350080.jpg",
+              "colorName": "红",
+              "rgb": "248,224,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/_I4EqX5FGStG3HYr8Z9o2g==/109951167338948230.jpg",
+              "colorName": "白",
+              "rgb": "248,240,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/j1Ni4kDrVk8jf5e44_zhDQ==/2539871862571061.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/DmrEz0M4GwSeISIReCNNgw==/109951171319581237.jpg",
+              "colorName": "红",
+              "rgb": "88,16,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/6N8P0OvhA1CVihjEsMwX2g==/109951170323583596.jpg",
+              "colorName": "红",
+              "rgb": "152,48,56"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/OcHsZ3fgCSaqy-KDqrCV3A==/109951169527811153.jpg",
+              "colorName": "黄",
+              "rgb": "248,232,224"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/xb0zKtczZ_JV28P2TEY7Kw==/109951170450377806.jpg",
+              "colorName": "红",
+              "rgb": "40,32,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/J5nowFc7Epy1kQB2T9jIZA==/109951170962782578.jpg",
+              "colorName": "红",
+              "rgb": "160,72,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/T1K0vZ288s71_MKr3KJK5g==/109951169869151339.jpg",
+              "colorName": "白",
+              "rgb": "248,248,248"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/ScwYuq88dnahampgDQ9Hxw==/109951166158713797.jpg",
+              "colorName": "红",
+              "rgb": "232,48,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/J4tPHh-Ayb0PAHsN-P1fiQ==/109951170469828129.jpg",
+              "colorName": "紫",
+              "rgb": "24,0,32"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/LMJ_Ml3wkdYYhC9Iek-kvw==/109951164945881971.jpg",
+              "colorName": "黄",
+              "rgb": "240,216,136"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/gozts_soojmdyEIn2SFdWg==/109951170171871204.jpg",
+              "colorName": "黄",
+              "rgb": "248,216,80"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/AfFx_DLuAnV8ctvw_ILqLw==/109951170138595918.jpg",
+              "colorName": "红",
+              "rgb": "88,24,16"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/qP85jcrONLD1jtRSFoffFw==/109951170261457989.jpg",
+              "colorName": "红",
+              "rgb": "248,192,192"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/1CBiUCxiCTjEQsihY8eEZQ==/109951164945893554.jpg",
+              "colorName": "紫",
+              "rgb": "88,48,88"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/erwNzmHeFoRKv1jJPixhlg==/109951170144446672.jpg",
+              "colorName": "红",
+              "rgb": "216,88,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/RmyXrZ3npZhfhI98lMtQtQ==/109951168142043290.jpg",
+              "colorName": "黄",
+              "rgb": "64,56,40"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/bpSIdIfHUVL5lzItkXquvA==/109951170479356879.jpg",
+              "colorName": "黄",
+              "rgb": "248,200,64"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/djQ6z-r849_eFQ3IyzUzUw==/109951169463241639.jpg",
+              "colorName": "白",
+              "rgb": "240,232,240"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/lvnDZPuvFZOUcbXy-mfqig==/109951169459991843.jpg",
+              "colorName": "红",
+              "rgb": "176,80,96"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/rpHp9LXPISjd9_T0XLNPKA==/109951166029877989.jpg",
+              "colorName": "红",
+              "rgb": "48,24,24"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/PX50NwJpb2h5wQTd2A8Dmg==/109951163393412039.jpg",
+              "colorName": "黄",
+              "rgb": "248,240,200"
+            },
+            {
+              "albumPicUrl": "http://p1.music.126.net/d122XjfgjMXws66257_fsQ==/109951168308702213.jpg",
+              "colorName": "白",
+              "rgb": "240,240,240"
+            }
+          ],
+          "top1Color": "粉"
+        }
+      }
+    },
+    "annualSingerList": [
+      {
+        "rank": 1,
+        "singerName": "初音ミク",
+        "singerId": 159692,
+        "singerPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+        "top5Songs": [
+          {
+            "songId": 2125017521,
+            "name": "Encounter (feat. 初音ミク)",
+            "playCount": 50,
+            "index": 1
+          },
+          {
+            "songId": 3314692780,
+            "name": "カイコ(feat. 初音ミク)",
+            "playCount": 19,
+            "index": 2
+          },
+          {
+            "songId": 3356257929,
+            "name": "画脂鏤氷",
+            "playCount": 17,
+            "index": 3
+          },
+          {
+            "songId": 2037085150,
+            "name": "ザムザ",
+            "playCount": 16,
+            "index": 4
+          },
+          {
+            "songId": 1901650244,
+            "name": "「±0」",
+            "playCount": 15,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": 0,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 131067,
+        "playCnt": 751,
+        "fanPercent": 7,
+        "fansRank": 7,
+        "fansRankNum": 12405,
+        "annualSingerUserCount": 6547821
+      },
+      {
+        "rank": 2,
+        "singerName": "重音テト",
+        "singerId": 1141075,
+        "singerPicUrl": "http://p1.music.126.net/UtRq_OiYAR7oitJ2vTeCQw==/109951169749378592.jpg",
+        "top5Songs": [
+          {
+            "songId": 2135490449,
+            "name": "ヒットメーカー (feat. 重音テト)",
+            "playCount": 16,
+            "index": 1
+          },
+          {
+            "songId": 3382709068,
+            "name": "Approve Please, Genie!",
+            "playCount": 14,
+            "index": 2
+          },
+          {
+            "songId": 3378813781,
+            "name": "numb numb (feat. Hatsune Miku, Kasane Teto)",
+            "playCount": 12,
+            "index": 3
+          },
+          {
+            "songId": 2729297572,
+            "name": "バイバイ、エンドロール",
+            "playCount": 12,
+            "index": 4
+          },
+          {
+            "songId": 2742965504,
+            "name": "PPPP (feat. Hatsune Miku, Kasane Teto)",
+            "playCount": 11,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": 0,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 32478,
+        "playCnt": 226,
+        "fanPercent": 15,
+        "fansRank": 15,
+        "fansRankNum": 7083,
+        "annualSingerUserCount": 3193656
+      },
+      {
+        "rank": 3,
+        "singerName": "可不",
+        "singerId": 47893107,
+        "singerPicUrl": "http://p1.music.126.net/d3H3rEMsE-6jngeL9hJKGw==/109951168274637376.jpg",
+        "top5Songs": [
+          {
+            "songId": 1875436617,
+            "name": "きゅうくらりん",
+            "playCount": 19,
+            "index": 1
+          },
+          {
+            "songId": 2071866065,
+            "name": "プロポーズ",
+            "playCount": 18,
+            "index": 2
+          },
+          {
+            "songId": 3363987447,
+            "name": "告白",
+            "playCount": 11,
+            "index": 3
+          },
+          {
+            "songId": 3399451583,
+            "name": "好きと読む (feat.可不)",
+            "playCount": 10,
+            "index": 4
+          },
+          {
+            "songId": 1912598037,
+            "name": "くうになる (feat. 可不&初音ミク)",
+            "playCount": 8,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": 0,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 23898,
+        "playCnt": 149,
+        "fanPercent": 28,
+        "fansRank": 28,
+        "fansRankNum": 2514,
+        "annualSingerUserCount": 99880
+      },
+      {
+        "rank": 4,
+        "singerName": "洛天依",
+        "singerId": 59655434,
+        "singerPicUrl": "http://p1.music.126.net/J0bVGsEKArDhVaY6kFRUtQ==/109951169244474954.jpg",
+        "top5Songs": [
+          {
+            "songId": 3385435803,
+            "name": "老师请解算我未来的人生",
+            "playCount": 17,
+            "index": 1
+          },
+          {
+            "songId": 2721061136,
+            "name": "在那栀子花树还未干枯的时候",
+            "playCount": 15,
+            "index": 2
+          },
+          {
+            "songId": 2600863278,
+            "name": "在云端提着花洒的女孩",
+            "playCount": 14,
+            "index": 3
+          },
+          {
+            "songId": 3364302039,
+            "name": "逃离不开",
+            "playCount": 13,
+            "index": 4
+          },
+          {
+            "songId": 1936315785,
+            "name": "Lavare(薰衣草)",
+            "playCount": 11,
+            "index": 5
+          }
+        ],
+        "follow": false,
+        "isMusician": 0,
+        "increase": null,
+        "isNew": 1,
+        "isOriginNew": 1,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 16747,
+        "playCnt": 100,
+        "fanPercent": 19,
+        "fansRank": 19,
+        "fansRankNum": 6520,
+        "annualSingerUserCount": 2398118
+      },
+      {
+        "rank": 5,
+        "singerName": "ピノキオピー",
+        "singerId": 15229,
+        "singerPicUrl": "http://p1.music.126.net/th-QiUQnF3OT_QsHUFZEUA==/109951163499387537.jpg",
+        "top5Songs": [
+          {
+            "songId": 2749049796,
+            "name": "愛属性",
+            "playCount": 21,
+            "index": 1
+          },
+          {
+            "songId": 1849309117,
+            "name": "ノンブレス・オブリージュ",
+            "playCount": 11,
+            "index": 2
+          },
+          {
+            "songId": 1951285318,
+            "name": "転生林檎",
+            "playCount": 9,
+            "index": 3
+          },
+          {
+            "songId": 2008003632,
+            "name": "デビルじゃないもん (feat. 初音ミク)",
+            "playCount": 9,
+            "index": 4
+          },
+          {
+            "songId": 2020725645,
+            "name": "匿名M (feat. 初音ミク & ARuFa)",
+            "playCount": 7,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": 5,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": 1,
+        "maxDecline": null,
+        "playDuration": 17409,
+        "playCnt": 95,
+        "fanPercent": 21,
+        "fansRank": 21,
+        "fansRankNum": 3346,
+        "annualSingerUserCount": 686833
+      },
+      {
+        "rank": 6,
+        "singerName": "DECO*27",
+        "singerId": 14001,
+        "singerPicUrl": "http://p1.music.126.net/8prxDZOlKYmWwdUbvY97fw==/109951174391961200.jpg",
+        "top5Songs": [
+          {
+            "songId": 3314692780,
+            "name": "カイコ(feat. 初音ミク)",
+            "playCount": 19,
+            "index": 1
+          },
+          {
+            "songId": 2639291583,
+            "name": "モニタリング(feat. 初音ミク)",
+            "playCount": 10,
+            "index": 2
+          },
+          {
+            "songId": 2008003632,
+            "name": "デビルじゃないもん (feat. 初音ミク)",
+            "playCount": 9,
+            "index": 3
+          },
+          {
+            "songId": 3345623512,
+            "name": "愛言葉V(feat. 初音ミク)",
+            "playCount": 7,
+            "index": 4
+          },
+          {
+            "songId": 2639290698,
+            "name": "モニタリング -Instrumental-",
+            "playCount": 7,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": -2,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 14040,
+        "playCnt": 89,
+        "fanPercent": null,
+        "fansRank": null,
+        "fansRankNum": null,
+        "annualSingerUserCount": 638049
+      },
+      {
+        "rank": 7,
+        "singerName": "柿崎ユウタ",
+        "singerId": 54033338,
+        "singerPicUrl": "http://p1.music.126.net/7EdulEOE2fFa7dUzgc40Lw==/109951169746168833.jpg",
+        "top5Songs": [
+          {
+            "songId": 3341026792,
+            "name": "月が綺麗ねと言われたい！",
+            "playCount": 47,
+            "index": 1
+          },
+          {
+            "songId": 3394813605,
+            "name": "圧倒的なアイラブユー",
+            "playCount": 12,
+            "index": 2
+          },
+          {
+            "songId": 2686243845,
+            "name": "レピド",
+            "playCount": 8,
+            "index": 3
+          },
+          {
+            "songId": 2103987239,
+            "name": "バカみたいに",
+            "playCount": 7,
+            "index": 4
+          },
+          {
+            "songId": 3370511674,
+            "name": "カプチーノ",
+            "playCount": 6,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": null,
+        "isNew": null,
+        "isOriginNew": 1,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 13078,
+        "playCnt": 89,
+        "fanPercent": null,
+        "fansRank": null,
+        "fansRankNum": null,
+        "annualSingerUserCount": 425216
+      },
+      {
+        "rank": 8,
+        "singerName": "Plum - Melodic Artist",
+        "singerId": 49726260,
+        "singerPicUrl": "http://p1.music.126.net/DhSVeaw_XiEM9To2o7ZeCQ==/109951171358355420.jpg",
+        "top5Songs": [
+          {
+            "songId": 2641832611,
+            "name": "비밀 인형극 II",
+            "playCount": 14,
+            "index": 1
+          },
+          {
+            "songId": 1877154641,
+            "name": "Vanilla Flavored Soda",
+            "playCount": 13,
+            "index": 2
+          },
+          {
+            "songId": 1877153908,
+            "name": "Flower Rocket",
+            "playCount": 13,
+            "index": 3
+          },
+          {
+            "songId": 1877153935,
+            "name": "Sinkhole",
+            "playCount": 12,
+            "index": 4
+          },
+          {
+            "songId": 1966149345,
+            "name": "Kaleidoscope",
+            "playCount": 9,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": null,
+        "isNew": null,
+        "isOriginNew": 1,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 17031,
+        "playCnt": 87,
+        "fanPercent": null,
+        "fansRank": null,
+        "fansRankNum": null,
+        "annualSingerUserCount": 16706
+      },
+      {
+        "rank": 9,
+        "singerName": "MIMI",
+        "singerId": 29813586,
+        "singerPicUrl": "http://p1.music.126.net/fL9f8YVWwtbCc_qF_fWW8Q==/109951166463534271.jpg",
+        "top5Songs": [
+          {
+            "songId": 1912598037,
+            "name": "くうになる (feat. 可不&初音ミク)",
+            "playCount": 8,
+            "index": 1
+          },
+          {
+            "songId": 2097828677,
+            "name": "はぐ (feat. 初音ミク & 可不)",
+            "playCount": 6,
+            "index": 2
+          },
+          {
+            "songId": 2029875908,
+            "name": "GLACIES (feat. 初音ミク)",
+            "playCount": 6,
+            "index": 3
+          },
+          {
+            "songId": 1961784984,
+            "name": "ヒミツ (feat. 可不)",
+            "playCount": 6,
+            "index": 4
+          },
+          {
+            "songId": 2700904766,
+            "name": "お砂糖哀歌 (feat. 初音ミク)",
+            "playCount": 6,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": -4,
+        "isNew": null,
+        "isOriginNew": 0,
+        "maxRise": null,
+        "maxDecline": 1,
+        "playDuration": 12696,
+        "playCnt": 85,
+        "fanPercent": null,
+        "fansRank": null,
+        "fansRankNum": null,
+        "annualSingerUserCount": 66740
+      },
+      {
+        "rank": 10,
+        "singerName": "Toby Fox",
+        "singerId": 1193377,
+        "singerPicUrl": "http://p1.music.126.net/1v0s2Vra64EGvHEPfcdj4w==/109951167080689608.jpg",
+        "top5Songs": [
+          {
+            "songId": 39227587,
+            "name": "Uwa!! So Temperate♫",
+            "playCount": 19,
+            "index": 1
+          },
+          {
+            "songId": 3397624229,
+            "name": "Cutie Mew Mew Magic",
+            "playCount": 11,
+            "index": 2
+          },
+          {
+            "songId": 39224640,
+            "name": "CORE",
+            "playCount": 6,
+            "index": 3
+          },
+          {
+            "songId": 39224646,
+            "name": "ASGORE",
+            "playCount": 5,
+            "index": 4
+          },
+          {
+            "songId": 39224658,
+            "name": "Last Goodbye",
+            "playCount": 5,
+            "index": 5
+          }
+        ],
+        "follow": true,
+        "isMusician": 0,
+        "increase": null,
+        "isNew": null,
+        "isOriginNew": 1,
+        "maxRise": null,
+        "maxDecline": null,
+        "playDuration": 8323,
+        "playCnt": 78,
+        "fanPercent": null,
+        "fansRank": null,
+        "fansRankNum": null,
+        "annualSingerUserCount": 324297
+      }
+    ],
+    "annualPlaylistAlbumList": [
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 3428868,
+          "albumName": "UNDERTALE Soundtrack",
+          "artistName": "Toby Fox",
+          "albumPicId": "109951168015051713",
+          "albumPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+          "playDays": 24,
+          "playCount": 46,
+          "playDuration": 4111
+        },
+        "rank": 1
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 96848090,
+          "albumName": "ATRI -My Dear Moments- (Original Soundtrack)",
+          "artistName": "松本文紀",
+          "albumPicId": "109951165392169353",
+          "albumPicUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+          "playDays": 15,
+          "playCount": 31,
+          "playDuration": 1201
+        },
+        "rank": 2
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 133071861,
+          "albumName": "Fragment of Eden",
+          "artistName": "Plum - Melodic Artist",
+          "albumPicId": "109951166373105865",
+          "albumPicUrl": "http://p1.music.126.net/XGHsj0FoF1wLFQTSlwSj_w==/109951166373105865.jpg",
+          "playDays": 15,
+          "playCount": 22,
+          "playDuration": 4354
+        },
+        "rank": 3
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 383473734,
+          "albumName": "DELTARUNE Chapter 5 (Original Game Soundtrack)",
+          "artistName": "Toby Fox",
+          "albumPicId": "109951173451153702",
+          "albumPicUrl": "http://p1.music.126.net/kJwaLkqS3w2IG867ZDVEWw==/109951173451153702.jpg",
+          "playDays": 8,
+          "playCount": 20,
+          "playDuration": 2781
+        },
+        "rank": 4
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 269756396,
+          "albumName": "情绪自留地",
+          "artistName": "路明熹",
+          "albumPicId": "109951170756501668",
+          "albumPicUrl": "http://p1.music.126.net/JqqZ8FHNg4nBT2vd2O1hww==/109951170756501668.jpg",
+          "playDays": 14,
+          "playCount": 18,
+          "playDuration": 1540
+        },
+        "rank": 5
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 153023757,
+          "albumName": "健将mixtape",
+          "artistName": "法老,小精灵",
+          "albumPicId": "109951168688783089",
+          "albumPicUrl": "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+          "playDays": 8,
+          "playCount": 17,
+          "playDuration": 1695
+        },
+        "rank": 6
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 149257265,
+          "albumName": "退潮",
+          "artistName": "法老",
+          "albumPicId": "109951167750223899",
+          "albumPicUrl": "http://p1.music.126.net/cK3Rm-WaJwNw9pOWg7DX-A==/109951167750223899.jpg",
+          "playDays": 10,
+          "playCount": 17,
+          "playDuration": 3170
+        },
+        "rank": 7
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 69986,
+          "albumName": "Selentia",
+          "artistName": "削除",
+          "albumPicId": "109951165315380201",
+          "albumPicUrl": "http://p1.music.126.net/62ry6gax3Loq1gSD52eKNA==/109951165315380201.jpg",
+          "playDays": 12,
+          "playCount": 14,
+          "playDuration": 2076
+        },
+        "rank": 8
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 35377042,
+          "albumName": "千恋＊万花 オリジナル・サウンドトラック",
+          "artistName": "Angel Note,Famishin",
+          "albumPicId": "19019352137357551",
+          "albumPicUrl": "http://p1.music.126.net/UtBzZyeeHb84vRQXWoH48A==/19019352137357551.jpg",
+          "playDays": 11,
+          "playCount": 13,
+          "playDuration": 2731
+        },
+        "rank": 9
+      },
+      {
+        "favoriteAlbum": {
+          "songId": 0,
+          "songName": null,
+          "playUrl": null,
+          "albumId": 350053605,
+          "albumName": "World’s Eclipse",
+          "artistName": "打打だいず",
+          "albumPicId": "109951172268081499",
+          "albumPicUrl": "http://p1.music.126.net/wJD7UPNpv1JDZaD9YnhWjA==/109951172268081499.jpg",
+          "playDays": 10,
+          "playCount": 11,
+          "playDuration": 2326
+        },
+        "rank": 10
+      }
+    ],
+    "annualSongList": [
+      {
+        "rank": 1,
+        "nowRank": 1,
+        "songName": "春意",
+        "songId": 2674172100,
+        "singerId": "52740062",
+        "artistNameList": "Soulloom苏洛牧",
+        "firstDate": 1775318400000,
+        "songPicId": "109951170474178433",
+        "songPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+        "playCnt": 88,
+        "playDays": 8,
+        "userCountOfThisAnnualSong": 1416,
+        "seasonName": "晚春"
+      },
+      {
+        "rank": 2,
+        "nowRank": 2,
+        "songName": "Encounter (feat. 初音ミク)",
+        "songId": 2125017521,
+        "singerId": "1072042,159692",
+        "artistNameList": "Orangestar,初音ミク",
+        "firstDate": 1781366400000,
+        "songPicId": "109951169321575830",
+        "songPicUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+        "playCnt": 50,
+        "playDays": 9,
+        "userCountOfThisAnnualSong": 64,
+        "seasonName": "长夏"
+      },
+      {
+        "rank": 3,
+        "nowRank": 3,
+        "songName": "月が綺麗ねと言われたい！",
+        "songId": 3341026792,
+        "singerId": "54033338",
+        "artistNameList": "柿崎ユウタ",
+        "firstDate": 1772467200000,
+        "songPicId": "109951172617879525",
+        "songPicUrl": "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+        "playCnt": 47,
+        "playDays": 17,
+        "userCountOfThisAnnualSong": 533909,
+        "seasonName": "早春"
+      },
+      {
+        "rank": 4,
+        "nowRank": 4,
+        "songName": "Last Dance",
+        "songId": 1370028656,
+        "singerId": "12903205",
+        "artistNameList": "Xomu",
+        "firstDate": 1770825600000,
+        "songPicId": "109951164127309465",
+        "songPicUrl": "http://p1.music.126.net/5c5td5fAH2mLxmhheVnwSQ==/109951164127309465.jpg",
+        "playCnt": 42,
+        "playDays": 13,
+        "userCountOfThisAnnualSong": 1155,
+        "seasonName": "隆冬"
+      },
+      {
+        "rank": 5,
+        "nowRank": 5,
+        "songName": "桜流し",
+        "songId": 2737537092,
+        "singerId": "97654074",
+        "artistNameList": "X Chamber",
+        "firstDate": 1777564800000,
+        "songPicId": "109951171892347931",
+        "songPicUrl": "http://p1.music.126.net/IPPkUBxH-8gpcEdSYNOUdw==/109951171892347931.jpg",
+        "playCnt": 25,
+        "playDays": 14,
+        "userCountOfThisAnnualSong": 816,
+        "seasonName": "暮春"
+      },
+      {
+        "rank": 6,
+        "nowRank": 6,
+        "songName": "Darkness (FROM LOST IN THE WOODS) (feat. WMD) (Remastered version)",
+        "songId": 1870135899,
+        "singerId": "48996480,775054",
+        "artistNameList": "GlezzProd,WMD",
+        "firstDate": 1777651200000,
+        "songPicId": "109951166291504783",
+        "songPicUrl": "http://p1.music.126.net/Y_vK7W1b461hzVByxo2qcA==/109951166291504783.jpg",
+        "playCnt": 24,
+        "playDays": 9,
+        "userCountOfThisAnnualSong": 3735,
+        "seasonName": "暮春"
+      },
+      {
+        "rank": 7,
+        "nowRank": 7,
+        "songName": "I Don't See Nobody But You",
+        "songId": 2676348978,
+        "singerId": "33511920",
+        "artistNameList": "Kkot",
+        "firstDate": 1771948800000,
+        "songPicId": "109951170495935710",
+        "songPicUrl": "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+        "playCnt": 23,
+        "playDays": 15,
+        "userCountOfThisAnnualSong": 2591,
+        "seasonName": "隆冬"
+      },
+      {
+        "rank": 8,
+        "nowRank": 8,
+        "songName": "Rainy Days",
+        "songId": 1422787535,
+        "singerId": "34336797",
+        "artistNameList": "Alf Wardhana",
+        "firstDate": 1770912000000,
+        "songPicId": "109951164700859892",
+        "songPicUrl": "http://p1.music.126.net/3lrQ2EUssLYvY5B2nQYHOw==/109951164700859892.jpg",
+        "playCnt": 22,
+        "playDays": 14,
+        "userCountOfThisAnnualSong": 4151,
+        "seasonName": "隆冬"
+      },
+      {
+        "rank": 9,
+        "nowRank": 9,
+        "songName": "unhappy",
+        "songId": 3332771263,
+        "singerId": "52498408",
+        "artistNameList": "s0rrow",
+        "firstDate": 1770393600000,
+        "songPicId": "109951173608427390",
+        "songPicUrl": "http://p1.music.126.net/6Vd1hbi_EVJNVvcaqmVq2w==/109951173608427390.jpg",
+        "playCnt": 22,
+        "playDays": 14,
+        "userCountOfThisAnnualSong": 722282,
+        "seasonName": "隆冬"
+      },
+      {
+        "rank": 10,
+        "nowRank": 10,
+        "songName": "Dear Moments",
+        "songId": 1487339803,
+        "singerId": "28083276",
+        "artistNameList": "赤尾ひかる",
+        "firstDate": 1781280000000,
+        "songPicId": "109951165392169353",
+        "songPicUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+        "playCnt": 22,
+        "playDays": 12,
+        "userCountOfThisAnnualSong": 1120,
+        "seasonName": "长夏"
+      }
+    ],
+    "annualPlaylist": {
+      "items": [
+        {
+          "songId": 2674172100,
+          "songName": "春意",
+          "playCount": 88,
+          "index": 1,
+          "artistId": "52740062",
+          "artistName": "Soulloom苏洛牧",
+          "picid": "109951170474178433",
+          "picUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2125017521,
+          "songName": "Encounter (feat. 初音ミク)",
+          "playCount": 50,
+          "index": 2,
+          "artistId": "1072042,159692",
+          "artistName": "Orangestar,初音ミク",
+          "picid": "109951169321575830",
+          "picUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 3341026792,
+          "songName": "月が綺麗ねと言われたい！",
+          "playCount": 47,
+          "index": 3,
+          "artistId": "54033338",
+          "artistName": "柿崎ユウタ",
+          "picid": "109951172617879525",
+          "picUrl": "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1370028656,
+          "songName": "Last Dance",
+          "playCount": 42,
+          "index": 4,
+          "artistId": "12903205",
+          "artistName": "Xomu",
+          "picid": "109951164127309465",
+          "picUrl": "http://p1.music.126.net/5c5td5fAH2mLxmhheVnwSQ==/109951164127309465.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2737537092,
+          "songName": "桜流し",
+          "playCount": 25,
+          "index": 5,
+          "artistId": "97654074",
+          "artistName": "X Chamber",
+          "picid": "109951171892347931",
+          "picUrl": "http://p1.music.126.net/IPPkUBxH-8gpcEdSYNOUdw==/109951171892347931.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1870135899,
+          "songName": "Darkness (FROM LOST IN THE WOODS) (feat. WMD) (Remastered version)",
+          "playCount": 24,
+          "index": 6,
+          "artistId": "48996480,775054",
+          "artistName": "GlezzProd,WMD",
+          "picid": "109951166291504783",
+          "picUrl": "http://p1.music.126.net/Y_vK7W1b461hzVByxo2qcA==/109951166291504783.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2676348978,
+          "songName": "I Don't See Nobody But You",
+          "playCount": 23,
+          "index": 7,
+          "artistId": "33511920",
+          "artistName": "Kkot",
+          "picid": "109951170495935710",
+          "picUrl": "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1422787535,
+          "songName": "Rainy Days",
+          "playCount": 22,
+          "index": 8,
+          "artistId": "34336797",
+          "artistName": "Alf Wardhana",
+          "picid": "109951164700859892",
+          "picUrl": "http://p1.music.126.net/3lrQ2EUssLYvY5B2nQYHOw==/109951164700859892.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 3332771263,
+          "songName": "unhappy",
+          "playCount": 22,
+          "index": 9,
+          "artistId": "52498408",
+          "artistName": "s0rrow",
+          "picid": "109951173608427390",
+          "picUrl": "http://p1.music.126.net/6Vd1hbi_EVJNVvcaqmVq2w==/109951173608427390.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1487339803,
+          "songName": "Dear Moments",
+          "playCount": 22,
+          "index": 10,
+          "artistId": "28083276",
+          "artistName": "赤尾ひかる",
+          "picid": "109951165392169353",
+          "picUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        }
+      ],
+      "pureItems": [
+        {
+          "songId": 2125017521,
+          "songName": "Encounter (feat. 初音ミク)",
+          "playCount": 50,
+          "index": 1,
+          "artistId": "1072042,159692",
+          "artistName": "Orangestar,初音ミク",
+          "picid": "109951169321575830",
+          "picUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 3341026792,
+          "songName": "月が綺麗ねと言われたい！",
+          "playCount": 47,
+          "index": 2,
+          "artistId": "54033338",
+          "artistName": "柿崎ユウタ",
+          "picid": "109951172617879525",
+          "picUrl": "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2676348978,
+          "songName": "I Don't See Nobody But You",
+          "playCount": 23,
+          "index": 3,
+          "artistId": "33511920",
+          "artistName": "Kkot",
+          "picid": "109951170495935710",
+          "picUrl": "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 3332771263,
+          "songName": "unhappy",
+          "playCount": 22,
+          "index": 4,
+          "artistId": "52498408",
+          "artistName": "s0rrow",
+          "picid": "109951173608427390",
+          "picUrl": "http://p1.music.126.net/6Vd1hbi_EVJNVvcaqmVq2w==/109951173608427390.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1487339803,
+          "songName": "Dear Moments",
+          "playCount": 22,
+          "index": 5,
+          "artistId": "28083276",
+          "artistName": "赤尾ひかる",
+          "picid": "109951165392169353",
+          "picUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2749049796,
+          "songName": "愛属性",
+          "playCount": 21,
+          "index": 6,
+          "artistId": "15229",
+          "artistName": "ピノキオピー",
+          "picid": "109951172055533023",
+          "picUrl": "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 1921774253,
+          "songName": "Diamond Dust",
+          "playCount": 20,
+          "index": 7,
+          "artistId": "33865167,0",
+          "artistName": "seatrus,駄々子",
+          "picid": "109951167068823525",
+          "picUrl": "http://p1.music.126.net/bSY7yOoQMBmpTaOxec37hQ==/109951167068823525.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 3385157830,
+          "songName": "存在に正解あり（存在正解）",
+          "playCount": 20,
+          "index": 8,
+          "artistId": "95780728",
+          "artistName": "命运结构",
+          "picid": "109951172908392121",
+          "picUrl": "http://p1.music.126.net/40Kmabh9lplEoaSbMO5XuQ==/109951172908392121.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 420134488,
+          "songName": "WE SURVIVED",
+          "playCount": 20,
+          "index": 9,
+          "artistId": "12047888",
+          "artistName": "dark cat",
+          "picid": "3399689959895351",
+          "picUrl": "http://p1.music.126.net/QGmL6BWOSyEj2mbRXG4aIQ==/3399689959895351.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        },
+        {
+          "songId": 2673818927,
+          "songName": "Меньше чем три",
+          "playCount": 20,
+          "index": 10,
+          "artistId": "58479779",
+          "artistName": "Нежное Это",
+          "picid": "109951172398741825",
+          "picUrl": "http://p1.music.126.net/Zr4qiaogZWdwCnjwOQX1jA==/109951172398741825.jpg",
+          "chorusSegmentStartPosition": null,
+          "chorusSegmentEndPosition": null
+        }
+      ]
+    },
+    "annualLyric": {
+      "candidateList": [
+        {
+          "song": {
+            "songId": 1422787535,
+            "songName": "Rainy Days",
+            "singerId": "34336797",
+            "singerName": "Alf Wardhana",
+            "songPicUrl": "http://p1.music.126.net/3lrQ2EUssLYvY5B2nQYHOw==/109951164700859892.jpg",
+            "rank": 1,
+            "playCnt": null,
+            "playDuration": null,
+            "bpm": null,
+            "albumID": null,
+            "albumName": null,
+            "albumCoverID": null
+          },
+          "chorus": {
+            "songId": 1422787535,
+            "chorusStart": 45000,
+            "chorusEnd": null
+          },
+          "lines": [
+            {
+              "text": "Nobody told us it was the best time",
+              "translatedText": "没人告诉我们那曾是最好的时光"
+            },
+            {
+              "text": "The bells chime, and I'm knockin' at your door",
+              "translatedText": "铃声作响 我在叩你的门"
+            },
+            {
+              "text": "Don't talk about the destiny",
+              "translatedText": "不必谈宿命"
+            },
+            {
+              "text": "'Cause all we need",
+              "translatedText": "因为我们只需要"
+            },
+            {
+              "text": "Is a small twinge of melancholy",
+              "translatedText": "一小阵的忧郁"
+            }
+          ]
+        },
+        {
+          "song": {
+            "songId": 3332771263,
+            "songName": "unhappy",
+            "singerId": "52498408",
+            "singerName": "s0rrow",
+            "songPicUrl": "http://p1.music.126.net/6Vd1hbi_EVJNVvcaqmVq2w==/109951173608427390.jpg",
+            "rank": 2,
+            "playCnt": null,
+            "playDuration": null,
+            "bpm": null,
+            "albumID": null,
+            "albumName": null,
+            "albumCoverID": null
+          },
+          "chorus": {
+            "songId": 3332771263,
+            "chorusStart": 31500,
+            "chorusEnd": null
+          },
+          "lines": [
+            {
+              "text": "You are, you are very pretty",
+              "translatedText": "你啊 你真的很漂亮"
+            },
+            {
+              "text": "I'm so very ugly",
+              "translatedText": "而我是那么的丑陋"
+            },
+            {
+              "text": "Will you even love me, anymore (love me)",
+              "translatedText": "你会再爱我吗 哪怕一点点（爱我）"
+            },
+            {
+              "text": "You can, you can live without me",
+              "translatedText": "你可以 你可以离开我生活"
+            },
+            {
+              "text": "That makes me unhappy",
+              "translatedText": "那让我感到不开心"
+            }
+          ]
+        },
+        {
+          "song": {
+            "songId": 1487339803,
+            "songName": "Dear Moments",
+            "singerId": "28083276",
+            "singerName": "赤尾ひかる",
+            "songPicUrl": "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg",
+            "rank": 3,
+            "playCnt": null,
+            "playDuration": null,
+            "bpm": null,
+            "albumID": null,
+            "albumName": null,
+            "albumCoverID": null
+          },
+          "chorus": {
+            "songId": 1487339803,
+            "chorusStart": 74531,
+            "chorusEnd": null
+          },
+          "lines": [
+            {
+              "text": "手と手繋いだ帰り道",
+              "translatedText": "手牵手的回家路上"
+            },
+            {
+              "text": "茜染まる渚",
+              "translatedText": "夕阳洒落海滨"
+            },
+            {
+              "text": "何でもないひと時が",
+              "translatedText": "曾经两手空空的时光"
+            },
+            {
+              "text": "今では　愛しい瞬間",
+              "translatedText": "却是如今最心爱的回忆瞬间"
+            },
+            {
+              "text": "古いアルバムの片隅に 残る雫の痕",
+              "translatedText": "泪痕，残留在旧相簿的角落"
+            }
+          ]
+        },
+        {
+          "song": {
+            "songId": 3385157830,
+            "songName": "存在に正解あり（存在正解）",
+            "singerId": "95780728",
+            "singerName": "命运结构",
+            "songPicUrl": "http://p1.music.126.net/40Kmabh9lplEoaSbMO5XuQ==/109951172908392121.jpg",
+            "rank": 4,
+            "playCnt": null,
+            "playDuration": null,
+            "bpm": null,
+            "albumID": null,
+            "albumName": null,
+            "albumCoverID": null
+          },
+          "chorus": {
+            "songId": 3385157830,
+            "chorusStart": 81000,
+            "chorusEnd": null
+          },
+          "lines": [
+            {
+              "text": "人の終わりは 何処にあるの",
+              "translatedText": "人类的终点究竟在何处"
+            },
+            {
+              "text": "命の痕跡 いつまで残る",
+              "translatedText": "生命的痕迹能留存到何时"
+            },
+            {
+              "text": "月までの距離",
+              "translatedText": "到月球的距离"
+            },
+            {
+              "text": "砂のように小さい",
+              "translatedText": "如尘沙一般渺小"
+            },
+            {
+              "text": "水 血管 神様 謎",
+              "translatedText": "水源 血管 神明 谜题"
+            }
+          ]
+        },
+        {
+          "song": {
+            "songId": 420134488,
+            "songName": "WE SURVIVED",
+            "singerId": "12047888",
+            "singerName": "dark cat",
+            "songPicUrl": "http://p1.music.126.net/QGmL6BWOSyEj2mbRXG4aIQ==/3399689959895351.jpg",
+            "rank": 5,
+            "playCnt": null,
+            "playDuration": null,
+            "bpm": null,
+            "albumID": null,
+            "albumName": null,
+            "albumCoverID": null
+          },
+          "chorus": {
+            "songId": 420134488,
+            "chorusStart": 25500,
+            "chorusEnd": null
+          },
+          "lines": [
+            {
+              "text": "雨雲の灯りで 瞳をつないで",
+              "translatedText": "云雨的光连接着眼睛"
+            },
+            {
+              "text": "ようやく 辿り着いた",
+              "translatedText": "终于到达"
+            },
+            {
+              "text": "ここは大きな 日本家屋",
+              "translatedText": "这幢日式大房子"
+            },
+            {
+              "text": "长いトンネルを抜けるまで",
+              "translatedText": "穿过长隧道后"
+            },
+            {
+              "text": "怖かったよね",
+              "translatedText": "感觉有点害怕"
+            }
+          ]
+        }
+      ]
+    },
+    "annualSingerLetterList": [],
+    "annualSingerComparePage": {
+      "singers": [
+        {
+          "year": 2024,
+          "singerId": 47893107,
+          "singerName": "可不",
+          "singerPicid": "109951168274637376",
+          "singerPicUrl": "http://p1.music.126.net/d3H3rEMsE-6jngeL9hJKGw==/109951168274637376.jpg",
+          "risk": false
+        },
+        {
+          "year": 2025,
+          "singerId": 159692,
+          "singerName": "初音ミク",
+          "singerPicid": "109951172350533947",
+          "singerPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+          "risk": false
+        },
+        {
+          "year": 2026,
+          "singerId": 159692,
+          "singerName": "初音ミク",
+          "singerPicid": "109951172350533947",
+          "singerPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+          "risk": false
+        }
+      ]
+    },
+    "lyricsAndMusicDTO": {
+      "lyricsItem": {
+        "artistName": "ピノキオピー",
+        "artistPicUrl": null,
+        "playCount": 94,
+        "songName": "愛属性",
+        "singerID": "15229",
+        "songID": 2749049796,
+        "songPicUrl": "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+        "playCount25": 21,
+        "picUrlList": [
+          "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+          "http://p1.music.126.net/3qR4zO7HNPniOdqVwXskzQ==/109951166047813417.jpg",
+          "http://p1.music.126.net/EhGb7OM1AamV-SDPk5VDZA==/109951167483617497.jpg",
+          "http://p1.music.126.net/HObiwtctlwAc9xHA8U7hfw==/109951168160211419.jpg",
+          "http://p1.music.126.net/ScwYuq88dnahampgDQ9Hxw==/109951166158713797.jpg"
+        ]
+      },
+      "musicItem": {
+        "artistName": "ピノキオピー",
+        "artistPicUrl": null,
+        "playCount": 94,
+        "songName": "愛属性",
+        "singerID": "15229",
+        "songID": 2749049796,
+        "songPicUrl": "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+        "playCount25": 21,
+        "picUrlList": [
+          "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+          "http://p1.music.126.net/3qR4zO7HNPniOdqVwXskzQ==/109951166047813417.jpg",
+          "http://p1.music.126.net/EhGb7OM1AamV-SDPk5VDZA==/109951167483617497.jpg",
+          "http://p1.music.126.net/HObiwtctlwAc9xHA8U7hfw==/109951168160211419.jpg",
+          "http://p1.music.126.net/ScwYuq88dnahampgDQ9Hxw==/109951166158713797.jpg"
+        ]
+      }
+    },
+    "memoryDTO": null,
+    "playlist": null,
+    "decadeKeyword": {
+      "keywordInfo": [
+        {
+          "keyword": "今天",
+          "year": null,
+          "occurrenceCount": 1,
+          "years": [
+            2025
+          ]
+        },
+        {
+          "keyword": "成为",
+          "year": null,
+          "occurrenceCount": 1,
+          "years": [
+            2026
+          ]
+        }
+      ]
+    },
+    "encounter": {
+      "regDate": 1734175290000,
+      "totalPlayDuration": 1519036,
+      "yearDurationList": [
+        {
+          "year": 2024,
+          "playDuration": 2723
+        },
+        {
+          "year": 2025,
+          "playDuration": 550141
+        },
+        {
+          "year": 2026,
+          "playDuration": 966172
+        }
+      ],
+      "equivalentList": null
+    },
+    "recordWall": {
+      "yearRecordList": [
+        {
+          "year": 2024,
+          "songList": [
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+              "rank": 1,
+              "playCnt": 6,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "153023757",
+              "albumName": "健将mixtape",
+              "albumCoverID": "109951168688783089"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/erwNzmHeFoRKv1jJPixhlg==/109951170144446672.jpg",
+              "rank": 2,
+              "playCnt": 4,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "253563588",
+              "albumName": "命短し恋せよキメラ",
+              "albumCoverID": "109951170144446672"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/4he6wloUIYF2jEPMNw7C_g==/109951167852593687.jpg",
+              "rank": 3,
+              "playCnt": 4,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "91046709",
+              "albumName": "Tempestissimo",
+              "albumCoverID": "109951167852593687"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
+              "rank": 4,
+              "playCnt": 3,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "151125530",
+              "albumName": "埋汰",
+              "albumCoverID": "109951167852652412"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/dGTTm5qJz4GjJUed39EEiw==/109951164515352771.jpg",
+              "rank": 5,
+              "playCnt": 3,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "3451227",
+              "albumName": "αβ叫喚<通常盤>",
+              "albumCoverID": "109951164515352771"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "songList": [
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+              "rank": 1,
+              "playCnt": 60,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "153023757",
+              "albumName": "健将mixtape",
+              "albumCoverID": "109951168688783089"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/AyOZCkH55VboMessdJnXGg==/109951170067309376.jpg",
+              "rank": 2,
+              "playCnt": 46,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "251617453",
+              "albumName": "モニタリング",
+              "albumCoverID": "109951170067309376"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/zY3LhRNh4kWQnnx1DPmYwA==/109951169504181601.jpg",
+              "rank": 3,
+              "playCnt": 31,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "192552804",
+              "albumName": "電脳眠眠猫",
+              "albumCoverID": "109951169504181601"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/krUzudT5MAVgG9T7zuNkEg==/109951170958970815.jpg",
+              "rank": 4,
+              "playCnt": 29,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "271308266",
+              "albumName": "25時、ナイトコードで。 SEKAI ALBUM vol.3",
+              "albumCoverID": "109951170958970815"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/L0lDDKJ8Y-jzxDUe3iVGoA==/109951165947846681.jpg",
+              "rank": 5,
+              "playCnt": 28,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "126886176",
+              "albumName": "【国人首翻】黑白棋/シロクロリバーシ",
+              "albumCoverID": "109951165947846681"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "songList": [
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+              "rank": 1,
+              "playCnt": 88,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "262462482",
+              "albumName": "春意",
+              "albumCoverID": "109951170474178433"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/sHMLmBR_X-MBpw2ASf-iaw==/109951163729510742.jpg",
+              "rank": 2,
+              "playCnt": 63,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "389795",
+              "albumName": "Yael Naim",
+              "albumCoverID": "109951163729510742"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+              "rank": 3,
+              "playCnt": 50,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "185447681",
+              "albumName": "Encounter",
+              "albumCoverID": "109951169321575830"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+              "rank": 4,
+              "playCnt": 47,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "358953628",
+              "albumName": "月が綺麗ねと言われたい！",
+              "albumCoverID": "109951172617879525"
+            },
+            {
+              "songId": null,
+              "songName": null,
+              "singerId": null,
+              "singerName": null,
+              "songPicUrl": "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+              "rank": 5,
+              "playCnt": 46,
+              "playDuration": null,
+              "bpm": null,
+              "albumID": "3428868",
+              "albumName": "UNDERTALE Soundtrack",
+              "albumCoverID": "109951168015051713"
+            }
+          ]
+        }
+      ]
+    },
+    "genreEvolution": {
+      "yearGenreList": [
+        {
+          "year": 2024,
+          "genreList": [
+            {
+              "genreName": "二次元",
+              "rank": 1,
+              "ratio": 65,
+              "playCnt": 39
+            },
+            {
+              "genreName": "日本流行",
+              "rank": 2,
+              "ratio": 12,
+              "playCnt": 7
+            },
+            {
+              "genreName": "Phonk",
+              "rank": 3,
+              "ratio": 12,
+              "playCnt": 7
+            },
+            {
+              "genreName": "嘻哈说唱",
+              "rank": 4,
+              "ratio": 9,
+              "playCnt": 5
+            },
+            {
+              "genreName": "欧美流行",
+              "rank": 5,
+              "ratio": 2,
+              "playCnt": 1
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "genreList": [
+            {
+              "genreName": "二次元",
+              "rank": 1,
+              "ratio": 68,
+              "playCnt": 2171
+            },
+            {
+              "genreName": "日本流行",
+              "rank": 2,
+              "ratio": 15,
+              "playCnt": 436
+            },
+            {
+              "genreName": "嘻哈说唱",
+              "rank": 3,
+              "ratio": 12,
+              "playCnt": 359
+            },
+            {
+              "genreName": "舞曲",
+              "rank": 4,
+              "ratio": 3,
+              "playCnt": 78
+            },
+            {
+              "genreName": "Hardcore",
+              "rank": 5,
+              "ratio": 2,
+              "playCnt": 47
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "genreList": [
+            {
+              "genreName": "二次元",
+              "rank": 1,
+              "ratio": 58,
+              "playCnt": 2088
+            },
+            {
+              "genreName": "日本流行",
+              "rank": 2,
+              "ratio": 17,
+              "playCnt": 568
+            },
+            {
+              "genreName": "嘻哈说唱",
+              "rank": 3,
+              "ratio": 11,
+              "playCnt": 343
+            },
+            {
+              "genreName": "另类/独立",
+              "rank": 4,
+              "ratio": 9,
+              "playCnt": 284
+            },
+            {
+              "genreName": "欧美流行",
+              "rank": 5,
+              "ratio": 5,
+              "playCnt": 137
+            }
+          ]
+        }
+      ],
+      "genreGrow": {
+        "genreYearCount": 3,
+        "priorityValue": 1,
+        "genreList": [
+          "二次元",
+          "日本流行",
+          "嘻哈说唱"
+        ]
+      },
+      "word": null,
+      "type": 2,
+      "placeholders": {
+        "year": "3",
+        "count": "8"
+      },
+      "styleType": null,
+      "personalizedText1": null,
+      "personalizedText2": null,
+      "praiseText": null
+    },
+    "decadeCompanions": {
+      "mostPlayedSinger": {
+        "singerId": 159692,
+        "singerName": "初音ミク",
+        "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+        "playCnt": 1426,
+        "isSleep": null,
+        "companyYear": null,
+        "companyDay": null
+      },
+      "lateListenSinger": {
+        "singerId": 1141075,
+        "singerName": "重音テト",
+        "artistPicUrl": "http://p1.music.126.net/UtRq_OiYAR7oitJ2vTeCQw==/109951169749378592.jpg",
+        "playCnt": 190,
+        "isSleep": 1,
+        "companyYear": null,
+        "companyDay": null
+      },
+      "longestCompanionSinger": {
+        "singerId": 47893107,
+        "singerName": "可不",
+        "artistPicUrl": "http://p1.music.126.net/d3H3rEMsE-6jngeL9hJKGw==/109951168274637376.jpg",
+        "playCnt": null,
+        "isSleep": null,
+        "companyYear": 3,
+        "companyDay": 127
+      }
+    },
+    "musicPersonality": {
+      "typeCode": "ENTJ",
+      "mainQuadrant": "NT",
+      "eiPercent": 82,
+      "quadrantCovers": [
+        {
+          "quadrant": "NF",
+          "coverUrls": [
+            "http://p1.music.126.net/F6iOfm25HL8OLZWgrVVB1Q==/109951165779582807.jpg",
+            "http://p1.music.126.net/RmyXrZ3npZhfhI98lMtQtQ==/109951168142043290.jpg",
+            "http://p1.music.126.net/Qw_gyr-82M11J7H9S77VPg==/109951170406088878.jpg",
+            "http://p1.music.126.net/dJcV5gY6JbaqtPdf9mGEVA==/109951170474178433.jpg",
+            "http://p1.music.126.net/fpcRaptwyJArBk2yVHOcug==/109951166355467180.jpg",
+            "http://p1.music.126.net/L0lDDKJ8Y-jzxDUe3iVGoA==/109951165947846681.jpg"
+          ]
+        },
+        {
+          "quadrant": "NT",
+          "coverUrls": [
+            "http://p1.music.126.net/zY3LhRNh4kWQnnx1DPmYwA==/109951169504181601.jpg",
+            "http://p1.music.126.net/xPQtq1YAb0Asr2Pe87z0ug==/109951168829619946.jpg",
+            "http://p1.music.126.net/gozts_soojmdyEIn2SFdWg==/109951170171871204.jpg",
+            "http://p1.music.126.net/Q8U0jJHtO4QQ6dDatmOUdw==/109951172617879525.jpg",
+            "http://p1.music.126.net/4PPSVwXr4ZQ059gYtoLZww==/109951165533745772.jpg",
+            "http://p1.music.126.net/HvBJEE6TAMY34wIc96UWLQ==/109951169321575830.jpg",
+            "http://p1.music.126.net/AyOZCkH55VboMessdJnXGg==/109951170067309376.jpg",
+            "http://p1.music.126.net/krUzudT5MAVgG9T7zuNkEg==/109951170958970815.jpg",
+            "http://p1.music.126.net/mQcab-6L7D-w1lRxmYB7MQ==/109951168015051713.jpg",
+            "http://p1.music.126.net/88iYP1VLdsRVDQ11x0oKIg==/109951167229202030.jpg",
+            "http://p1.music.126.net/8d6xvUjjtTKmoiQhbyYDrw==/109951170410073756.jpg",
+            "http://p1.music.126.net/ssdvPWYfmjFPFceeDd4X7w==/109951168567590905.jpg",
+            "http://p1.music.126.net/b6cwIaAUy5MXSm3iNC0KNg==/109951163352158677.jpg",
+            "http://p1.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg",
+            "http://p1.music.126.net/U1O9KNMOxFNpNdhuYtnWJQ==/109951170495935710.jpg",
+            "http://p1.music.126.net/qcjajZghGF2_RSwlYIRH6Q==/109951166373113563.jpg",
+            "http://p1.music.126.net/sHMLmBR_X-MBpw2ASf-iaw==/109951163729510742.jpg",
+            "http://p1.music.126.net/wTO7xsKa9YbeZGtgMzDZGw==/109951163807651102.jpg",
+            "http://p1.music.126.net/tMW8rCSFMCOB0Mevzv5fEQ==/109951167986519685.jpg",
+            "http://p1.music.126.net/EYW7ixzw1R0qQO-LJX_2Fw==/109951171530414726.jpg",
+            "http://p1.music.126.net/XGHsj0FoF1wLFQTSlwSj_w==/109951166373105865.jpg",
+            "http://p1.music.126.net/5c5td5fAH2mLxmhheVnwSQ==/109951164127309465.jpg",
+            "http://p1.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
+            "http://p1.music.126.net/cK3Rm-WaJwNw9pOWg7DX-A==/109951167750223899.jpg",
+            "http://p1.music.126.net/L-FHseLF0tNRwwc30EdCvw==/109951173946843783.jpg",
+            "http://p1.music.126.net/Y_vK7W1b461hzVByxo2qcA==/109951166291504783.jpg",
+            "http://p1.music.126.net/b2vzmM3_-Ni5Ne-KAaH96A==/109951169285887945.jpg",
+            "http://p1.music.126.net/3lrQ2EUssLYvY5B2nQYHOw==/109951164700859892.jpg",
+            "http://p1.music.126.net/0FlavtrN2DNdHNmXL9-QCw==/109951173518389238.jpg",
+            "http://p1.music.126.net/6BBYgk1qKPYG9-aHQI2oCw==/109951172689862375.jpg"
+          ]
+        },
+        {
+          "quadrant": "SJ",
+          "coverUrls": [
+            "http://p1.music.126.net/pdKj_OtlHt4Iv7-XbcqWwA==/109951172055533023.jpg",
+            "http://p1.music.126.net/hCZpnIBhdRAyRH_z8yG6PA==/109951170400194012.jpg",
+            "http://p1.music.126.net/f7VNp1ea18mgTLnhtAZDSg==/109951173516992872.jpg",
+            "http://p1.music.126.net/I3XunOL3IGvZeEuT6ZtXkQ==/7923080790859517.jpg",
+            "http://p1.music.126.net/JqMi5hER6yVK4t5vPWLztw==/109951163288734913.jpg",
+            "http://p1.music.126.net/M8N-oEHuASbL9UOVy4uWJA==/109951169070082946.jpg",
+            "http://p1.music.126.net/9xfigmVZJjOnU9eHeuX4Cg==/109951168989576292.jpg",
+            "http://p1.music.126.net/zzqw3auqAJN_W_9jhCmnGg==/109951172350478348.jpg",
+            "http://p1.music.126.net/ibaYCZtqVRnecs2ArfgHSg==/109951170086762854.jpg"
+          ]
+        },
+        {
+          "quadrant": "SP",
+          "coverUrls": [
+            "http://p1.music.126.net/jfC9Vhlah7CrImvFES_1gA==/109951167689185250.jpg",
+            "http://p1.music.126.net/62ry6gax3Loq1gSD52eKNA==/109951165315380201.jpg",
+            "http://p1.music.126.net/-BSiiFCG3af8tGe8IayXvg==/109951172240436598.jpg",
+            "http://p1.music.126.net/IPPkUBxH-8gpcEdSYNOUdw==/109951171892347931.jpg",
+            "http://p1.music.126.net/KNG-m7xRLgGiov4pfeMERw==/109951165392169353.jpg"
+          ]
+        }
+      ]
+    },
+    "musicTwins": {
+      "age": "62",
+      "regDate": 1748091130000,
+      "constellation": "白羊座",
+      "mbti": {
+        "typeCode": "INFJ",
+        "mainQuadrant": "NF",
+        "eiPercent": 53,
+        "quadrantCovers": null
+      },
+      "mostSinger": {
+        "singerId": 159692,
+        "singerName": "初音ミク",
+        "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+        "isSleep": null
+      },
+      "sleepMostSinger": {
+        "singerId": 1141075,
+        "singerName": "重音テト",
+        "artistPicUrl": "http://p1.music.126.net/UtRq_OiYAR7oitJ2vTeCQw==/109951169749378592.jpg",
+        "isSleep": 1
+      },
+      "yearMostSinger": {
+        "singerId": 47893107,
+        "singerName": "可不",
+        "artistPicUrl": "http://p1.music.126.net/d3H3rEMsE-6jngeL9hJKGw==/109951168274637376.jpg",
+        "isSleep": null
+      },
+      "city": "上海",
+      "durationInfo": {
+        "userPlayDuration": 1519036,
+        "matchPlayDuration": 134045,
+        "diffDuration": 1384991
+      },
+      "periodName": "晚上",
+      "keywordInfo": {
+        "keyword": "成为",
+        "hitNum": 274
+      },
+      "genreInfo": {
+        "commonCnt": 4,
+        "genreName": "二次元"
+      },
+      "seasonInfo": {
+        "commonCnt": 4,
+        "seasonName": "冬天"
+      },
+      "singerInfo": {
+        "commonCnt": 1,
+        "singer": {
+          "singerId": 159692,
+          "singerName": "初音ミク",
+          "artistPicUrl": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg",
+          "isSleep": null
+        }
+      },
+      "songInfo": null,
+      "albumInfo": null,
+      "similarPreference": [
+        {
+          "type": 1,
+          "placeholders": {
+            "commonCnt": 1,
+            "singerName1": "初音ミク",
+            "singerPicUrl1": "http://p1.music.126.net/9vDGt6BedyJz8KMV7GDwlw==/109951172350533947.jpg"
+          }
+        },
+        {
+          "type": 2,
+          "placeholders": {
+            "keyword": "成为",
+            "hitNum": 274
+          }
+        }
+      ]
+    },
+    "storyDTO": null,
+    "villageMemory": null,
+    "musician": {
+      "singerName": null,
+      "singerID": null,
+      "singerPicID": null,
+      "playDuration": 249636,
+      "followMusicianNum": 6,
+      "listenUserNum": null,
+      "songNum": null,
+      "collectNum": null
+    },
+    "vip": {
+      "vip": {
+        "isBlack": 0,
+        "isSvip": 0,
+        "isCurrentYearVip": 1,
+        "blackFirstStartTime": 1734105600000,
+        "svipFirstStartTime": 1762531200000,
+        "currentYearVipDtCnt": 20,
+        "playSongNum": 225,
+        "saveMoneyNum": 450,
+        "dressInterestsNum": 1,
+        "ownCollectionCnt": 1,
+        "interestInfo": [
+          {
+            "pendantId": "7071571",
+            "coverId": "109951173774594868",
+            "rank": 1
+          }
+        ],
+        "playDayNum": 0,
+        "likeQuality": null
+      },
+      "album": {
+        "totalAmount": null,
+        "totalBuySongNum": null,
+        "totalBuyAblumNum": null,
+        "totalGiveSongNum": null,
+        "totalGiveAlbumNum": null,
+        "bugEntityAlbumNum": null,
+        "lookShowNum": null,
+        "lookArtistNum": null,
+        "cityNum": null
+      },
+      "doubleSpace": null,
+      "isBuyHuachenyu": 0,
+      "firstBuyHuachenyuDt": null,
+      "isGetPrize": 0
+    },
+    "noteDTO": {
+      "commentNum": 6,
+      "commentConsumeDay": 65,
+      "highEventId": null,
+      "highEventImgsPicUrl": null,
+      "highEventGetSocCnt": null,
+      "highEventTitle": null,
+      "highEventContent": null,
+      "highEventPubDate": null,
+      "getInteractiveUnt": null,
+      "eventLikeCnt": 2,
+      "commentEventCnt": null,
+      "eventSongPlayCnt": null,
+      "songCommentSocCnt": 4,
+      "eventNum": null
+    },
+    "deviceSummary": {
+      "terminalTypes": [
+        "PC"
+      ],
+      "terminalTypeCnt": 1,
+      "durationPercentile": 95.12,
+      "topChannelDisplayName": "电脑",
+      "topChannelBrandIdentityName": "桌面音乐搭子",
+      "topChannelActiveDays": 155
+    },
+    "freeListen": {
+      "interestsDuration": 32700,
+      "playVipSongNum": null,
+      "percent": null,
+      "adsDuration": null,
+      "convertNum": null,
+      "interestsPeriod": null,
+      "interestsDay": 14,
+      "playSongNum": 10,
+      "songID": 3360515719,
+      "songName": "INTERNET ANGEL",
+      "singerID": "94216475,94224492",
+      "singerName": "Aiobahn +81,超てんちゃん",
+      "songCoverID": "109951172904731199",
+      "playCnt": 1,
+      "yunbeiAmt": 850,
+      "yunbeiDay": 0,
+      "yunbeiDonateAmt": 0,
+      "helpedAnimalNum": null,
+      "potentialHelpedAnimalNum": null,
+      "canHelpAnimalNum": 2
+    },
+    "listenTogether": {
+      "playDuration": 13920792,
+      "aiPlayDuration": null
+    },
+    "promote": null
+  },
+  "message": ""
+}
